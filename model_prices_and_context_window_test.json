@@ -10942,6 +10942,8 @@
     "supports_reasoning": true
   },
   "bedrock/ap-northeast-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_batches": 3.6e-07,
     "input_cost_per_token_flex": 3.6e-07,
@@ -11092,6 +11094,8 @@
     "supports_reasoning": true
   },
   "bedrock/ap-south-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_batches": 3.6e-07,
     "input_cost_per_token_flex": 3.6e-07,
@@ -11216,6 +11220,8 @@
     "supports_vision": false
   },
   "bedrock/ap-southeast-3/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -11498,6 +11504,8 @@
     "output_cost_per_token_priority": 2.52e-06
   },
   "bedrock/eu-north-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_batches": 3.6e-07,
     "input_cost_per_token_flex": 3.6e-07,
@@ -11841,6 +11849,8 @@
     "supports_reasoning": true
   },
   "bedrock/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
     "input_cost_per_token_priority": 1.05e-06,
@@ -11972,6 +11982,8 @@
     "supports_reasoning": true
   },
   "bedrock/sa-east-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_batches": 3.6e-07,
     "input_cost_per_token_flex": 3.6e-07,
@@ -12251,6 +12263,8 @@
     "supports_reasoning": true
   },
   "bedrock/us-east-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
@@ -12293,6 +12307,8 @@
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/index.json"
   },
   "bedrock/us-east-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1e-06,
     "input_cost_per_token_batches": 5e-07,
     "input_cost_per_token_flex": 5e-07,
@@ -12402,6 +12418,8 @@
     "supports_reasoning": true
   },
   "bedrock/us-east-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
@@ -13111,6 +13129,8 @@
     "supports_reasoning": true
   },
   "bedrock/us-west-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
@@ -13151,6 +13171,8 @@
     "supports_vision": false
   },
   "bedrock/us-west-2/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1e-06,
     "input_cost_per_token_batches": 5e-07,
     "input_cost_per_token_flex": 5e-07,
@@ -15425,12 +15447,16 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 6.25e-08,
+        "cache_read_input_token_cost": 1e-08,
+        "explicit_cache_read_input_token_cost": 5e-09,
         "input_cost_per_token": 5e-08,
         "output_cost_per_token": 4e-07,
         "range": [
@@ -15439,6 +15465,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 3.125e-07,
+        "cache_read_input_token_cost": 5e-08,
+        "explicit_cache_read_input_token_cost": 2.5e-08,
         "input_cost_per_token": 2.5e-07,
         "output_cost_per_token": 2e-06,
         "range": [
@@ -15514,15 +15543,17 @@
     ]
   },
   "dashscope/qwen-max": {
+    "cache_read_input_token_cost": 3.2e-07,
     "input_cost_per_token": 1.6e-06,
     "litellm_provider": "dashscope",
     "max_input_tokens": 30720,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 6.4e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
-    "supports_reasoning": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
     "supports_tool_choice": true
   },
   "qwen-mt-flash": {
@@ -15566,16 +15597,41 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
   },
   "dashscope/qwen-plus": {
-    "input_cost_per_token": 4e-07,
     "litellm_provider": "dashscope",
-    "max_input_tokens": 129024,
-    "max_output_tokens": 16384,
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
   },
   "dashscope/qwen-plus-2025-01-25": {
     "input_cost_per_token": 4e-07,
@@ -15890,13 +15946,16 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "cache_read_input_token_cost": 8e-08,
+        "cache_creation_input_token_cost": 3.75e-07,
+        "cache_read_input_token_cost": 6e-08,
+        "explicit_cache_read_input_token_cost": 3e-08,
         "input_cost_per_token": 3e-07,
         "output_cost_per_token": 1.5e-06,
         "range": [
@@ -15905,7 +15964,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 1.2e-07,
+        "cache_creation_input_token_cost": 6.25e-07,
+        "cache_read_input_token_cost": 1e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "output_cost_per_token": 2.5e-06,
         "range": [
@@ -15914,7 +15975,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 2e-07,
+        "cache_creation_input_token_cost": 1e-06,
+        "cache_read_input_token_cost": 1.6e-07,
+        "explicit_cache_read_input_token_cost": 8e-08,
         "input_cost_per_token": 8e-07,
         "output_cost_per_token": 4e-06,
         "range": [
@@ -15923,7 +15986,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 4e-07,
+        "cache_creation_input_token_cost": 2e-06,
+        "cache_read_input_token_cost": 3.2e-07,
+        "explicit_cache_read_input_token_cost": 1.6e-07,
         "input_cost_per_token": 1.6e-06,
         "output_cost_per_token": 9.6e-06,
         "range": [
@@ -16310,13 +16375,17 @@
     "max_input_tokens": 260096,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
         "input_cost_per_token": 2e-07,
         "output_cost_per_token": 1.6e-06,
         "range": [
@@ -16325,6 +16394,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 3.75e-07,
+        "cache_read_input_token_cost": 6e-08,
+        "explicit_cache_read_input_token_cost": 3e-08,
         "input_cost_per_token": 3e-07,
         "output_cost_per_token": 2.4e-06,
         "range": [
@@ -16333,6 +16405,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 7.5e-07,
+        "cache_read_input_token_cost": 1.2e-07,
+        "explicit_cache_read_input_token_cost": 6e-08,
         "input_cost_per_token": 6e-07,
         "output_cost_per_token": 4.8e-06,
         "range": [
@@ -16653,13 +16728,16 @@
     "max_input_tokens": 991808,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 5e-07,
+        "explicit_cache_read_input_token_cost": 4e-08,
         "input_cost_per_token": 4e-07,
         "output_cost_per_token": 2.4e-06,
         "range": [
@@ -16668,6 +16746,8 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "output_cost_per_token": 3e-06,
         "range": [
@@ -17024,9 +17104,9 @@
   "dashscope/qwen3.7-plus": {
     "litellm_provider": "dashscope",
     "max_input_tokens": 991808,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -17035,7 +17115,9 @@
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 5e-07,
         "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
         "input_cost_per_token": 4e-07,
         "output_cost_per_token": 1.6e-06,
         "range": [
@@ -17044,7 +17126,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 1.5e-06,
         "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
         "input_cost_per_token": 1.2e-06,
         "output_cost_per_token": 4.8e-06,
         "range": [
@@ -19015,6 +19099,9 @@
   "deepseek-v4-flash": {
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6e-09,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
+    "successor_model": "deepseek-flash",
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_cache_hit": 6e-09,
     "litellm_provider": "deepseek",
@@ -19340,6 +19427,9 @@
   "deepseek/deepseek-v4-flash": {
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6e-09,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
+    "successor_model": "deepseek/deepseek-flash",
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_cache_hit": 6e-09,
     "litellm_provider": "deepseek",
@@ -35990,6 +36080,8 @@
   },
   "mistral.ministral-3-14b-instruct": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2e-07,
     "input_cost_per_token_batches": 1e-07,
     "input_cost_per_token_flex": 1e-07,
@@ -36013,6 +36105,8 @@
   },
   "mistral.ministral-3-3b-instruct": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1e-07,
     "input_cost_per_token_batches": 5e-08,
     "input_cost_per_token_flex": 5e-08,
@@ -36036,6 +36130,8 @@
   },
   "mistral.ministral-3-8b-instruct": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.5e-07,
     "input_cost_per_token_batches": 7e-08,
     "input_cost_per_token_flex": 7e-08,
@@ -36982,6 +37078,8 @@
     "supports_tool_choice": true
   },
   "moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
@@ -51722,6 +51820,8 @@
     "supports_vision": false
   },
   "zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1e-06,
     "input_cost_per_token_batches": 5e-07,
     "input_cost_per_token_flex": 5e-07,
@@ -56110,14 +56210,20 @@
     "supports_tool_choice": true
   },
   "qwencloud/deepseek-v4-flash-0731": {
-    "cache_read_input_token_cost": 4e-08,
-    "input_cost_per_token": 2e-07,
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 4.4e-07,
     "litellm_provider": "qwencloud",
     "max_input_tokens": 1000000,
     "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 4e-07,
-    "source": "https://www.qwencloud.com/models",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 2.2e-07,
+      "output_cost_per_token": 6.6e-07
+    },
+    "output_cost_per_token": 1.32e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -56183,6 +56289,7 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "qwencloud/qwen-coder": {
@@ -56202,12 +56309,16 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 6.25e-08,
+        "cache_read_input_token_cost": 1e-08,
+        "explicit_cache_read_input_token_cost": 5e-09,
         "input_cost_per_token": 5e-08,
         "output_cost_per_token": 4e-07,
         "range": [
@@ -56216,6 +56327,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 3.125e-07,
+        "cache_read_input_token_cost": 5e-08,
+        "explicit_cache_read_input_token_cost": 2.5e-08,
         "input_cost_per_token": 2.5e-07,
         "output_cost_per_token": 2e-06,
         "range": [
@@ -56254,28 +56368,55 @@
     ]
   },
   "qwencloud/qwen-max": {
+    "cache_read_input_token_cost": 3.2e-07,
     "input_cost_per_token": 1.6e-06,
     "litellm_provider": "qwencloud",
     "max_input_tokens": 30720,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 6.4e-06,
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
-    "supports_reasoning": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
     "supports_tool_choice": true
   },
   "qwencloud/qwen-plus": {
-    "input_cost_per_token": 4e-07,
     "litellm_provider": "qwencloud",
-    "max_input_tokens": 129024,
-    "max_output_tokens": 16384,
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
   },
   "qwencloud/qwen-plus-2025-01-25": {
     "input_cost_per_token": 4e-07,
@@ -56471,13 +56612,16 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "cache_read_input_token_cost": 8e-08,
+        "cache_creation_input_token_cost": 3.75e-07,
+        "cache_read_input_token_cost": 6e-08,
+        "explicit_cache_read_input_token_cost": 3e-08,
         "input_cost_per_token": 3e-07,
         "output_cost_per_token": 1.5e-06,
         "range": [
@@ -56486,7 +56630,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 1.2e-07,
+        "cache_creation_input_token_cost": 6.25e-07,
+        "cache_read_input_token_cost": 1e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "output_cost_per_token": 2.5e-06,
         "range": [
@@ -56495,7 +56641,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 2e-07,
+        "cache_creation_input_token_cost": 1e-06,
+        "cache_read_input_token_cost": 1.6e-07,
+        "explicit_cache_read_input_token_cost": 8e-08,
         "input_cost_per_token": 8e-07,
         "output_cost_per_token": 4e-06,
         "range": [
@@ -56504,7 +56652,9 @@
         ]
       },
       {
-        "cache_read_input_token_cost": 4e-07,
+        "cache_creation_input_token_cost": 2e-06,
+        "cache_read_input_token_cost": 3.2e-07,
+        "explicit_cache_read_input_token_cost": 1.6e-07,
         "input_cost_per_token": 1.6e-06,
         "output_cost_per_token": 9.6e-06,
         "range": [
@@ -56836,13 +56986,17 @@
     "max_input_tokens": 260096,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
         "input_cost_per_token": 2e-07,
         "output_cost_per_token": 1.6e-06,
         "range": [
@@ -56851,6 +57005,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 3.75e-07,
+        "cache_read_input_token_cost": 6e-08,
+        "explicit_cache_read_input_token_cost": 3e-08,
         "input_cost_per_token": 3e-07,
         "output_cost_per_token": 2.4e-06,
         "range": [
@@ -56859,6 +57016,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 7.5e-07,
+        "cache_read_input_token_cost": 1.2e-07,
+        "explicit_cache_read_input_token_cost": 6e-08,
         "input_cost_per_token": 6e-07,
         "output_cost_per_token": 4.8e-06,
         "range": [
@@ -56873,13 +57033,16 @@
     "max_input_tokens": 991808,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 5e-07,
+        "explicit_cache_read_input_token_cost": 4e-08,
         "input_cost_per_token": 4e-07,
         "output_cost_per_token": 2.4e-06,
         "range": [
@@ -56888,6 +57051,8 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
         "input_cost_per_token": 5e-07,
         "output_cost_per_token": 3e-06,
         "range": [
@@ -56917,9 +57082,9 @@
   "qwencloud/qwen3.7-plus": {
     "litellm_provider": "qwencloud",
     "max_input_tokens": 991808,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
-    "source": "https://www.qwencloud.com/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -56928,7 +57093,9 @@
     "supports_vision": true,
     "tiered_pricing": [
       {
+        "cache_creation_input_token_cost": 5e-07,
         "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
         "input_cost_per_token": 4e-07,
         "output_cost_per_token": 1.6e-06,
         "range": [
@@ -56937,7 +57104,9 @@
         ]
       },
       {
+        "cache_creation_input_token_cost": 1.5e-06,
         "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
         "input_cost_per_token": 1.2e-06,
         "output_cost_per_token": 4.8e-06,
         "range": [
@@ -57298,14 +57467,20 @@
     "supports_tool_choice": true
   },
   "qwen_ai_platform/deepseek-v4-flash-0731": {
-    "cache_read_input_token_cost": 4e-08,
-    "input_cost_per_token": 2e-07,
+    "cache_read_input_token_cost": 4.24e-08,
+    "input_cost_per_token": 4.24e-07,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 1000000,
     "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 4e-07,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.12e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 2.12e-07,
+      "output_cost_per_token": 6.36e-07
+    },
+    "output_cost_per_token": 1.272e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -57328,29 +57503,50 @@
     "supports_tool_choice": true
   },
   "qwen_ai_platform/glm-5.1": {
-    "cache_read_input_token_cost": 2.6e-07,
-    "input_cost_per_token": 1.4e-06,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 202745,
     "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 4.4e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.03125e-06,
+        "cache_read_input_token_cost": 1.65e-07,
+        "explicit_cache_read_input_token_cost": 8.25e-08,
+        "input_cost_per_token": 8.25e-07,
+        "output_cost_per_token": 3.301e-06,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.375e-06,
+        "cache_read_input_token_cost": 2.2e-07,
+        "explicit_cache_read_input_token_cost": 1.1e-07,
+        "input_cost_per_token": 1.1e-06,
+        "output_cost_per_token": 3.851e-06,
+        "range": [
+          32000.0,
+          200000.0
+        ]
+      }
+    ]
   },
   "qwen_ai_platform/glm-5.2": {
-    "cache_read_input_token_cost": 2.8e-07,
-    "input_cost_per_token": 1.4e-06,
+    "cache_read_input_token_cost": 2.75e-07,
+    "input_cost_per_token": 1.1e-06,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 1048576,
     "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 4.4e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_token": 3.851e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -57358,19 +57554,22 @@
     "supports_tool_choice": true
   },
   "qwen_ai_platform/kimi-k2.7-code": {
-    "cache_read_input_token_cost": 1.9e-07,
-    "input_cost_per_token": 9.5e-07,
+    "cache_creation_input_token_cost": 1.1175e-06,
+    "cache_read_input_token_cost": 1.788e-07,
+    "explicit_cache_read_input_token_cost": 8.94e-08,
+    "input_cost_per_token": 8.94e-07,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 229376,
     "max_output_tokens": 16384,
     "mode": "chat",
-    "output_cost_per_token": 4e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_token": 3.713e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "qwen_ai_platform/qwen-coder": {
@@ -57390,22 +57589,40 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 5e-08,
-        "output_cost_per_token": 4e-07,
+        "cache_creation_input_token_cost": 2.75e-08,
+        "cache_read_input_token_cost": 4.4e-09,
+        "explicit_cache_read_input_token_cost": 2.2e-09,
+        "input_cost_per_token": 2.2e-08,
+        "output_cost_per_token": 2.16e-07,
         "range": [
           0,
+          128000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.0875e-07,
+        "cache_read_input_token_cost": 1.74e-08,
+        "explicit_cache_read_input_token_cost": 8.7e-09,
+        "input_cost_per_token": 8.7e-08,
+        "output_cost_per_token": 8.61e-07,
+        "range": [
+          128000.0,
           256000.0
         ]
       },
       {
-        "input_cost_per_token": 2.5e-07,
-        "output_cost_per_token": 2e-06,
+        "cache_creation_input_token_cost": 2.1625e-07,
+        "cache_read_input_token_cost": 3.46e-08,
+        "explicit_cache_read_input_token_cost": 1.73e-08,
+        "input_cost_per_token": 1.73e-07,
+        "output_cost_per_token": 1.721e-06,
         "range": [
           256000.0,
           1000000.0
@@ -57418,22 +57635,30 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 5e-08,
-        "output_cost_per_token": 4e-07,
+        "input_cost_per_token": 2.2e-08,
+        "output_cost_per_token": 2.16e-07,
         "range": [
           0,
+          128000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 8.7e-08,
+        "output_cost_per_token": 8.61e-07,
+        "range": [
+          128000.0,
           256000.0
         ]
       },
       {
-        "input_cost_per_token": 2.5e-07,
-        "output_cost_per_token": 2e-06,
+        "input_cost_per_token": 1.73e-07,
+        "output_cost_per_token": 1.721e-06,
         "range": [
           256000.0,
           1000000.0
@@ -57442,63 +57667,102 @@
     ]
   },
   "qwen_ai_platform/qwen-max": {
-    "input_cost_per_token": 1.6e-06,
+    "cache_read_input_token_cost": 6.9e-08,
+    "input_cost_per_token": 3.45e-07,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 30720,
     "max_output_tokens": 8192,
     "mode": "chat",
-    "output_cost_per_token": 6.4e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_token": 1.377e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
-    "supports_reasoning": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
     "supports_tool_choice": true
   },
   "qwen_ai_platform/qwen-plus": {
-    "input_cost_per_token": 4e-07,
     "litellm_provider": "qwen_ai_platform",
-    "max_input_tokens": 129024,
-    "max_output_tokens": 16384,
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.4375e-07,
+        "cache_read_input_token_cost": 2.3e-08,
+        "explicit_cache_read_input_token_cost": 1.15e-08,
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_reasoning_token": 1.147e-06,
+        "output_cost_per_token": 2.87e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 4.3125e-07,
+        "cache_read_input_token_cost": 6.9e-08,
+        "explicit_cache_read_input_token_cost": 3.45e-08,
+        "input_cost_per_token": 3.45e-07,
+        "output_cost_per_reasoning_token": 3.441e-06,
+        "output_cost_per_token": 2.868e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 8.6125e-07,
+        "cache_read_input_token_cost": 1.378e-07,
+        "explicit_cache_read_input_token_cost": 6.89e-08,
+        "input_cost_per_token": 6.89e-07,
+        "output_cost_per_reasoning_token": 9.175e-06,
+        "output_cost_per_token": 6.881e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
   },
   "qwen_ai_platform/qwen-plus-2025-01-25": {
-    "input_cost_per_token": 4e-07,
+    "input_cost_per_token": 1.15e-07,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 129024,
     "max_output_tokens": 8192,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_token": 2.87e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true
   },
   "qwen_ai_platform/qwen-plus-2025-04-28": {
-    "input_cost_per_token": 4e-07,
+    "input_cost_per_token": 1.15e-07,
     "litellm_provider": "qwen_ai_platform",
-    "max_input_tokens": 129024,
+    "max_input_tokens": 98304,
     "max_output_tokens": 16384,
     "mode": "chat",
-    "output_cost_per_reasoning_token": 4e-06,
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_reasoning_token": 1.147e-06,
+    "output_cost_per_token": 2.87e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true
   },
   "qwen_ai_platform/qwen-plus-2025-07-14": {
-    "input_cost_per_token": 4e-07,
+    "input_cost_per_token": 1.15e-07,
     "litellm_provider": "qwen_ai_platform",
-    "max_input_tokens": 129024,
+    "max_input_tokens": 98304,
     "max_output_tokens": 16384,
     "mode": "chat",
-    "output_cost_per_reasoning_token": 4e-06,
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_reasoning_token": 1.147e-06,
+    "output_cost_per_token": 2.87e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true
@@ -57565,27 +57829,36 @@
   },
   "qwen_ai_platform/qwen-plus-latest": {
     "litellm_provider": "qwen_ai_platform",
-    "max_input_tokens": 997952,
+    "max_input_tokens": 995904,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 4e-07,
-        "output_cost_per_reasoning_token": 4e-06,
-        "output_cost_per_token": 1.2e-06,
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_reasoning_token": 1.147e-06,
+        "output_cost_per_token": 2.87e-07,
         "range": [
           0,
+          128000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 3.45e-07,
+        "output_cost_per_reasoning_token": 3.441e-06,
+        "output_cost_per_token": 2.868e-06,
+        "range": [
+          128000.0,
           256000.0
         ]
       },
       {
-        "input_cost_per_token": 1.2e-06,
-        "output_cost_per_reasoning_token": 1.2e-05,
-        "output_cost_per_token": 3.6e-06,
+        "input_cost_per_token": 6.89e-07,
+        "output_cost_per_reasoning_token": 9.175e-06,
+        "output_cost_per_token": 6.881e-06,
         "range": [
           256000.0,
           1000000.0
@@ -57659,42 +57932,51 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "cache_read_input_token_cost": 8e-08,
-        "input_cost_per_token": 3e-07,
-        "output_cost_per_token": 1.5e-06,
+        "cache_creation_input_token_cost": 1.8e-07,
+        "cache_read_input_token_cost": 2.88e-08,
+        "explicit_cache_read_input_token_cost": 1.44e-08,
+        "input_cost_per_token": 1.44e-07,
+        "output_cost_per_token": 5.74e-07,
         "range": [
           0,
           32000.0
         ]
       },
       {
-        "cache_read_input_token_cost": 1.2e-07,
-        "input_cost_per_token": 5e-07,
-        "output_cost_per_token": 2.5e-06,
+        "cache_creation_input_token_cost": 2.7e-07,
+        "cache_read_input_token_cost": 4.32e-08,
+        "explicit_cache_read_input_token_cost": 2.16e-08,
+        "input_cost_per_token": 2.16e-07,
+        "output_cost_per_token": 8.61e-07,
         "range": [
           32000.0,
           128000.0
         ]
       },
       {
-        "cache_read_input_token_cost": 2e-07,
-        "input_cost_per_token": 8e-07,
-        "output_cost_per_token": 4e-06,
+        "cache_creation_input_token_cost": 4.4875e-07,
+        "cache_read_input_token_cost": 7.18e-08,
+        "explicit_cache_read_input_token_cost": 3.59e-08,
+        "input_cost_per_token": 3.59e-07,
+        "output_cost_per_token": 1.434e-06,
         "range": [
           128000.0,
           256000.0
         ]
       },
       {
-        "cache_read_input_token_cost": 4e-07,
-        "input_cost_per_token": 1.6e-06,
-        "output_cost_per_token": 9.6e-06,
+        "cache_creation_input_token_cost": 8.9625e-07,
+        "cache_read_input_token_cost": 1.434e-07,
+        "explicit_cache_read_input_token_cost": 7.17e-08,
+        "input_cost_per_token": 7.17e-07,
+        "output_cost_per_token": 3.584e-06,
         "range": [
           256000.0,
           1000000.0
@@ -57707,38 +57989,38 @@
     "max_input_tokens": 997952,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 3e-07,
-        "output_cost_per_token": 1.5e-06,
+        "input_cost_per_token": 1.44e-07,
+        "output_cost_per_token": 5.74e-07,
         "range": [
           0,
           32000.0
         ]
       },
       {
-        "input_cost_per_token": 5e-07,
-        "output_cost_per_token": 2.5e-06,
+        "input_cost_per_token": 2.16e-07,
+        "output_cost_per_token": 8.61e-07,
         "range": [
           32000.0,
           128000.0
         ]
       },
       {
-        "input_cost_per_token": 8e-07,
-        "output_cost_per_token": 4e-06,
+        "input_cost_per_token": 3.59e-07,
+        "output_cost_per_token": 1.434e-06,
         "range": [
           128000.0,
           256000.0
         ]
       },
       {
-        "input_cost_per_token": 1.6e-06,
-        "output_cost_per_token": 9.6e-06,
+        "input_cost_per_token": 7.17e-07,
+        "output_cost_per_token": 3.584e-06,
         "range": [
           256000.0,
           1000000.0
@@ -58024,31 +58306,41 @@
     "max_input_tokens": 260096,
     "max_output_tokens": 32768,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 2e-07,
-        "output_cost_per_token": 1.6e-06,
+        "cache_creation_input_token_cost": 1.7875e-07,
+        "cache_read_input_token_cost": 2.86e-08,
+        "explicit_cache_read_input_token_cost": 1.43e-08,
+        "input_cost_per_token": 1.43e-07,
+        "output_cost_per_token": 1.434e-06,
         "range": [
           0,
           32000.0
         ]
       },
       {
-        "input_cost_per_token": 3e-07,
-        "output_cost_per_token": 2.4e-06,
+        "cache_creation_input_token_cost": 2.6875e-07,
+        "cache_read_input_token_cost": 4.3e-08,
+        "explicit_cache_read_input_token_cost": 2.15e-08,
+        "input_cost_per_token": 2.15e-07,
+        "output_cost_per_token": 2.15e-06,
         "range": [
           32000.0,
           128000.0
         ]
       },
       {
-        "input_cost_per_token": 6e-07,
-        "output_cost_per_token": 4.8e-06,
+        "cache_creation_input_token_cost": 5.375e-07,
+        "cache_read_input_token_cost": 8.6e-08,
+        "explicit_cache_read_input_token_cost": 4.3e-08,
+        "input_cost_per_token": 4.3e-07,
+        "output_cost_per_token": 4.301e-06,
         "range": [
           128000.0,
           256000.0
@@ -58061,23 +58353,38 @@
     "max_input_tokens": 991808,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
-        "input_cost_per_token": 4e-07,
-        "output_cost_per_token": 2.4e-06,
+        "cache_creation_input_token_cost": 1.4375e-07,
+        "explicit_cache_read_input_token_cost": 1.15e-08,
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_token": 6.88e-07,
         "range": [
           0,
+          128000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 3.5875e-07,
+        "explicit_cache_read_input_token_cost": 2.87e-08,
+        "input_cost_per_token": 2.87e-07,
+        "output_cost_per_token": 1.72e-06,
+        "range": [
+          128000.0,
           256000.0
         ]
       },
       {
-        "input_cost_per_token": 5e-07,
-        "output_cost_per_token": 3e-06,
+        "cache_creation_input_token_cost": 7.1625e-07,
+        "explicit_cache_read_input_token_cost": 5.73e-08,
+        "input_cost_per_token": 5.73e-07,
+        "output_cost_per_token": 3.44e-06,
         "range": [
           256000.0,
           1000000.0
@@ -58086,16 +58393,16 @@
     ]
   },
   "qwen_ai_platform/qwen3.7-max": {
-    "cache_creation_input_token_cost": 3.125e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "explicit_cache_read_input_token_cost": 2.5e-07,
-    "input_cost_per_token": 2.5e-06,
+    "cache_creation_input_token_cost": 2.0625e-06,
+    "cache_read_input_token_cost": 3.3e-07,
+    "explicit_cache_read_input_token_cost": 1.65e-07,
+    "input_cost_per_token": 1.65e-06,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 991808,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 7.5e-06,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "output_cost_per_token": 4.951e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -58105,9 +58412,9 @@
   "qwen_ai_platform/qwen3.7-plus": {
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 991808,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -58116,18 +58423,22 @@
     "supports_vision": true,
     "tiered_pricing": [
       {
-        "cache_read_input_token_cost": 8e-08,
-        "input_cost_per_token": 4e-07,
-        "output_cost_per_token": 1.6e-06,
+        "cache_creation_input_token_cost": 3.45e-07,
+        "cache_read_input_token_cost": 5.52e-08,
+        "explicit_cache_read_input_token_cost": 2.76e-08,
+        "input_cost_per_token": 2.76e-07,
+        "output_cost_per_token": 1.101e-06,
         "range": [
           0,
           256000.0
         ]
       },
       {
-        "cache_read_input_token_cost": 2.4e-07,
-        "input_cost_per_token": 1.2e-06,
-        "output_cost_per_token": 4.8e-06,
+        "cache_creation_input_token_cost": 1.0325e-06,
+        "cache_read_input_token_cost": 1.652e-07,
+        "explicit_cache_read_input_token_cost": 8.26e-08,
+        "input_cost_per_token": 8.26e-07,
+        "output_cost_per_token": 3.301e-06,
         "range": [
           256000.0,
           1000000.0
@@ -58171,14 +58482,14 @@
     "supports_web_search": true
   },
   "qwen_ai_platform/qwen3.8-omni-flash": {
-    "cache_read_input_token_cost": 1.6e-08,
-    "input_cost_per_token": 1.5e-07,
+    "cache_read_input_token_cost": 1.4e-08,
+    "input_cost_per_token": 1.13e-07,
     "litellm_provider": "qwen_ai_platform",
     "max_input_tokens": 991808,
     "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 4.7e-07,
-    "source": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+    "output_cost_per_token": 3.82e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_audio_input": true,
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -61345,7 +61656,8 @@
     "supports_video_input": false,
     "mode": "chat",
     "comment": "Open flagship GLM for long-horizon coding agents and million-token context work",
-    "source": "https://api.friendli.ai/serverless/v1/models"
+    "source": "https://api.friendli.ai/serverless/v1/models",
+    "deprecation_date": "2026-12-28"
   },
   "friendliai/deepseek-ai/DeepSeek-V3.2": {
     "litellm_provider": "friendliai",
@@ -67148,7 +67460,8 @@
     "supports_vision": false
   },
   "tencent/kimi-k3": {
-    "cache_creation_input_token_cost": 0.0,
+    "cache_creation_input_token_cost": 3e-06,
+    "cache_creation_input_token_cost_above_1hr": 6e-06,
     "cache_read_input_token_cost": 3e-07,
     "input_cost_per_token": 3e-06,
     "input_cost_per_token_cache_hit": 3e-07,
@@ -69795,18 +70108,18 @@
     "source": "https://docs.perplexity.ai/docs/agent-api/models"
   },
   "perplexity/openai/gpt-5.6-sol": {
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_creation_input_token_cost_above_272k_tokens": 1e-05,
+    "cache_creation_input_token_cost": 6.25e-06,
+    "cache_creation_input_token_cost_above_272k_tokens": 1.25e-05,
     "litellm_provider": "perplexity",
     "mode": "responses",
     "supports_web_search": true,
     "supports_function_calling": true,
-    "input_cost_per_token": 4e-06,
-    "output_cost_per_token": 2e-05,
-    "cache_read_input_token_cost": 4e-07,
-    "input_cost_per_token_above_272k_tokens": 8e-06,
-    "output_cost_per_token_above_272k_tokens": 3e-05,
-    "cache_read_input_token_cost_above_272k_tokens": 8e-07,
+    "input_cost_per_token": 5e-06,
+    "output_cost_per_token": 3e-05,
+    "cache_read_input_token_cost": 5e-07,
+    "input_cost_per_token_above_272k_tokens": 1e-05,
+    "output_cost_per_token_above_272k_tokens": 4.5e-05,
+    "cache_read_input_token_cost_above_272k_tokens": 1e-06,
     "source": "https://docs.perplexity.ai/docs/agent-api/models"
   },
   "perplexity/openai/gpt-5.6-terra": {
@@ -75202,7 +75515,9 @@
     "input_cost_per_token_above_200k_tokens": 4e-06,
     "output_cost_per_token_above_200k_tokens": 1.2e-05,
     "cache_read_input_token_cost_above_200k_tokens": 1e-06,
-    "source": "https://docs.perplexity.ai/docs/agent-api/models"
+    "source": "https://docs.perplexity.ai/docs/agent-api/models",
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_200k_tokens": 4e-06
   },
   "us-gov.anthropic.claude-sonnet-5-5": {
     "supports_between_tools_thinking": true,
@@ -81321,14 +81636,20 @@
     "supports_tool_choice": true
   },
   "dashscope/deepseek-v4-flash-0731": {
-    "cache_read_input_token_cost": 4e-08,
-    "input_cost_per_token": 2e-07,
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 4.4e-07,
     "litellm_provider": "dashscope",
     "max_input_tokens": 1000000,
     "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 4e-07,
-    "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 2.2e-07,
+      "output_cost_per_token": 6.6e-07
+    },
+    "output_cost_per_token": 1.32e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -81505,6 +81826,7 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "dashscope/qwen3.8-livetranslate-flash-realtime": {
@@ -89198,6 +89520,9 @@
   "deepseek-v4-flash-vision-exp": {
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6e-09,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
+    "successor_model": "deepseek-flash",
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_cache_hit": 6e-09,
     "litellm_provider": "deepseek",
@@ -89250,11 +89575,14 @@
     "supports_web_search": true
   },
   "deepseek/deepseek-flash-latest": {
-    "alias_of": "deepseek/deepseek-v4-flash"
+    "alias_of": "deepseek/deepseek-flash"
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6e-09,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://api-docs.deepseek.com/updates#deepseek-v41-flash-release",
+    "successor_model": "deepseek/deepseek-flash",
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_cache_hit": 6e-09,
     "litellm_provider": "deepseek",
@@ -89345,12 +89673,15 @@
   "tencent/minimax-m3": {
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6e-08,
+    "cache_read_input_token_cost_above_512k_tokens": 1.2e-07,
     "input_cost_per_token": 3e-07,
+    "input_cost_per_token_above_512k_tokens": 6e-07,
     "input_cost_per_token_cache_hit": 6e-08,
     "litellm_provider": "tencent",
     "max_input_tokens": 1000000,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
+    "output_cost_per_token_above_512k_tokens": 2.4e-06,
     "source": "https://www.tencentcloud.com/document/product/1300/78937",
     "supported_endpoints": [
       "/v1/chat/completions"
@@ -93966,6 +94297,8 @@
     ]
   },
   "bedrock_mantle/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2e-07,
     "input_cost_per_token_batches": 1e-07,
     "input_cost_per_token_flex": 1e-07,
@@ -93990,6 +94323,8 @@
     ]
   },
   "bedrock_mantle/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1e-07,
     "input_cost_per_token_batches": 5e-08,
     "input_cost_per_token_flex": 5e-08,
@@ -94014,6 +94349,8 @@
     ]
   },
   "bedrock_mantle/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.5e-07,
     "input_cost_per_token_batches": 7e-08,
     "input_cost_per_token_flex": 7e-08,
@@ -94109,6 +94446,8 @@
     ]
   },
   "bedrock_mantle/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
     "input_cost_per_token_flex": 3e-07,
@@ -94332,6 +94671,8 @@
     ]
   },
   "bedrock_mantle/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1e-06,
     "input_cost_per_token_batches": 5e-07,
     "input_cost_per_token_flex": 5e-07,
@@ -95608,34 +95949,34 @@
     "supports_vision": true
   },
   "perplexity_orchestrator/openai/gpt-5.6-sol": {
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_creation_input_token_cost_above_272k_tokens": 1e-05,
-    "cache_creation_input_token_cost_above_272k_tokens_flex": 5e-06,
-    "cache_creation_input_token_cost_above_272k_tokens_priority": 2e-05,
-    "cache_creation_input_token_cost_flex": 2.5e-06,
-    "cache_creation_input_token_cost_priority": 1e-05,
-    "cache_read_input_token_cost": 4e-07,
-    "cache_read_input_token_cost_above_272k_tokens": 8e-07,
-    "cache_read_input_token_cost_above_272k_tokens_flex": 4e-07,
-    "cache_read_input_token_cost_above_272k_tokens_priority": 1.6e-06,
-    "cache_read_input_token_cost_flex": 2e-07,
-    "cache_read_input_token_cost_priority": 8e-07,
-    "input_cost_per_token": 4e-06,
-    "input_cost_per_token_above_272k_tokens": 8e-06,
-    "input_cost_per_token_above_272k_tokens_flex": 4e-06,
-    "input_cost_per_token_above_272k_tokens_priority": 1.6e-05,
-    "input_cost_per_token_flex": 2e-06,
-    "input_cost_per_token_priority": 8e-06,
+    "cache_creation_input_token_cost": 6.25e-06,
+    "cache_creation_input_token_cost_above_272k_tokens": 1.25e-05,
+    "cache_creation_input_token_cost_above_272k_tokens_flex": 6.25e-06,
+    "cache_creation_input_token_cost_above_272k_tokens_priority": 2.5e-05,
+    "cache_creation_input_token_cost_flex": 3.125e-06,
+    "cache_creation_input_token_cost_priority": 1.25e-05,
+    "cache_read_input_token_cost": 5e-07,
+    "cache_read_input_token_cost_above_272k_tokens": 1e-06,
+    "cache_read_input_token_cost_above_272k_tokens_flex": 5e-07,
+    "cache_read_input_token_cost_above_272k_tokens_priority": 2e-06,
+    "cache_read_input_token_cost_flex": 2.5e-07,
+    "cache_read_input_token_cost_priority": 1e-06,
+    "input_cost_per_token": 5e-06,
+    "input_cost_per_token_above_272k_tokens": 1e-05,
+    "input_cost_per_token_above_272k_tokens_flex": 5e-06,
+    "input_cost_per_token_above_272k_tokens_priority": 2e-05,
+    "input_cost_per_token_flex": 2.5e-06,
+    "input_cost_per_token_priority": 1e-05,
     "litellm_provider": "perplexity_orchestrator",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "output_cost_per_token": 2e-05,
-    "output_cost_per_token_above_272k_tokens": 3e-05,
-    "output_cost_per_token_above_272k_tokens_flex": 1.5e-05,
-    "output_cost_per_token_above_272k_tokens_priority": 6e-05,
-    "output_cost_per_token_flex": 1e-05,
-    "output_cost_per_token_priority": 4e-05,
+    "output_cost_per_token": 3e-05,
+    "output_cost_per_token_above_272k_tokens": 4.5e-05,
+    "output_cost_per_token_above_272k_tokens_flex": 2.25e-05,
+    "output_cost_per_token_above_272k_tokens_priority": 9e-05,
+    "output_cost_per_token_flex": 1.5e-05,
+    "output_cost_per_token_priority": 6e-05,
     "source": "https://docs.perplexity.ai/docs/orchestrator/models",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -96221,13 +96562,22 @@
     "supports_tool_choice": true
   },
   "perplexity_orchestrator/perplexity/glm-5.3-flash": {
-    "cache_read_input_token_cost": 3e-08,
-    "input_cost_per_token": 1.5e-07,
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
     "litellm_provider": "perplexity_orchestrator",
     "max_input_tokens": 1000000,
     "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 5e-07,
+    "output_cost_per_token": 0.0,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2026-12-16T00:00:00Z",
+        "input_cost_per_token": 1.5e-07,
+        "output_cost_per_token": 5e-07,
+        "cache_read_input_token_cost": 3e-08,
+        "source": "https://docs.perplexity.ai/docs/orchestrator/models"
+      }
+    ],
     "source": "https://docs.perplexity.ai/docs/orchestrator/models",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -96326,7 +96676,7 @@
     "alias_of": "vertex_ai/xai/grok-4.7"
   },
   "bedrock/glm-latest": {
-    "alias_of": "global.zai.glm-5.3"
+    "alias_of": "global.zai.glm-5.4"
   },
   "gemini/nano-banana-latest": {
     "alias_of": "gemini/gemini-nano-banana-3"
@@ -121268,6 +121618,8 @@
     "supports_vision": true
   },
   "bedrock/ap-northeast-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -121288,6 +121640,8 @@
     "supports_vision": true
   },
   "bedrock/ap-northeast-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -121308,6 +121662,8 @@
     "supports_vision": true
   },
   "bedrock/ap-northeast-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -121668,6 +122024,8 @@
     "supports_vision": false
   },
   "bedrock/ap-northeast-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -122080,6 +122438,8 @@
     "supports_vision": true
   },
   "bedrock/ap-south-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -122100,6 +122460,8 @@
     "supports_vision": true
   },
   "bedrock/ap-south-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -122120,6 +122482,8 @@
     "supports_vision": true
   },
   "bedrock/ap-south-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -122559,6 +122923,8 @@
     "supports_vision": false
   },
   "bedrock/ap-south-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -122890,6 +123256,8 @@
     "supports_tool_choice": true
   },
   "bedrock/ap-southeast-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6.2e-07,
     "input_cost_per_token_flex": 3.1e-07,
     "input_cost_per_token_priority": 1.085e-06,
@@ -123009,6 +123377,8 @@
     "supports_vision": false
   },
   "bedrock/ap-southeast-2/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.03e-06,
     "input_cost_per_token_flex": 5.15e-07,
     "input_cost_per_token_priority": 1.8025e-06,
@@ -123274,6 +123644,8 @@
     "supports_vision": false
   },
   "bedrock/ap-southeast-3/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -123824,6 +124196,8 @@
     "supports_vision": false
   },
   "bedrock/eu-central-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -124004,6 +124378,8 @@
     "supports_vision": false
   },
   "bedrock/eu-central-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -124363,6 +124739,8 @@
     "supports_vision": false
   },
   "bedrock/eu-north-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -124720,6 +125098,8 @@
     "supports_vision": true
   },
   "bedrock/eu-south-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -124740,6 +125120,8 @@
     "supports_vision": true
   },
   "bedrock/eu-south-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -124760,6 +125142,8 @@
     "supports_vision": true
   },
   "bedrock/eu-south-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -124817,6 +125201,8 @@
     "supports_system_messages": true
   },
   "bedrock/eu-south-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -125115,6 +125501,8 @@
     "supports_vision": false
   },
   "bedrock/eu-south-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -125719,6 +126107,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -125739,6 +126129,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -125759,6 +126151,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -125858,6 +126252,8 @@
     "supports_system_messages": true
   },
   "bedrock/eu-west-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -126139,6 +126535,8 @@
     "supports_vision": false
   },
   "bedrock/eu-west-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -126401,6 +126799,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-2/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 3.1e-07,
     "input_cost_per_token_flex": 1.5e-07,
     "input_cost_per_token_priority": 5.4e-07,
@@ -126421,6 +126821,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-2/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.6e-07,
     "input_cost_per_token_flex": 8e-08,
     "input_cost_per_token_priority": 2.8e-07,
@@ -126441,6 +126843,8 @@
     "supports_vision": true
   },
   "bedrock/eu-west-2/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -126503,6 +126907,8 @@
     "supports_tool_choice": true
   },
   "bedrock/eu-west-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 9.3e-07,
     "input_cost_per_token_flex": 4.65e-07,
     "input_cost_per_token_priority": 1.6275e-06,
@@ -126801,6 +127207,8 @@
     "supports_vision": false
   },
   "bedrock/eu-west-2/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.55e-06,
     "input_cost_per_token_flex": 7.75e-07,
     "input_cost_per_token_priority": 2.7125e-06,
@@ -127385,6 +127793,8 @@
     "supports_vision": true
   },
   "bedrock/sa-east-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -127405,6 +127815,8 @@
     "supports_vision": true
   },
   "bedrock/sa-east-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -127425,6 +127837,8 @@
     "supports_vision": true
   },
   "bedrock/sa-east-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -127827,6 +128241,8 @@
     "supports_vision": false
   },
   "bedrock/sa-east-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -128768,6 +129184,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-northeast-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -128790,6 +129208,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-northeast-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -128812,6 +129232,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-northeast-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -128921,6 +129343,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/ap-northeast-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -129332,6 +129756,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/ap-northeast-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -129590,6 +130016,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-south-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -129612,6 +130040,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-south-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -129634,6 +130064,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-south-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -129743,6 +130175,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/ap-south-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -130154,6 +130588,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/ap-south-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -130412,6 +130848,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-2/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.06e-07,
     "input_cost_per_token_flex": 1.03e-07,
     "input_cost_per_token_priority": 3.605e-07,
@@ -130434,6 +130872,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-2/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.03e-07,
     "input_cost_per_token_flex": 5.15e-08,
     "input_cost_per_token_priority": 1.8025e-07,
@@ -130456,6 +130896,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-2/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.545e-07,
     "input_cost_per_token_flex": 7.725e-08,
     "input_cost_per_token_priority": 2.70375e-07,
@@ -130565,6 +131007,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/ap-southeast-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 6.2e-07,
     "input_cost_per_token_flex": 3.1e-07,
     "input_cost_per_token_priority": 1.085e-06,
@@ -130976,6 +131420,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/ap-southeast-2/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.03e-06,
     "input_cost_per_token_flex": 5.15e-07,
     "input_cost_per_token_priority": 1.8025e-06,
@@ -131234,6 +131680,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-3/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -131256,6 +131704,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-3/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -131278,6 +131728,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/ap-southeast-3/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.15e-07,
@@ -131365,6 +131817,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/ap-southeast-3/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -131776,6 +132230,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/ap-southeast-3/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -132062,6 +132518,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-central-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -132084,6 +132542,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-central-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -132106,6 +132566,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-central-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.15e-07,
@@ -132726,6 +133188,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-north-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -132748,6 +133212,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-north-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -132770,6 +133236,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-north-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.15e-07,
@@ -132857,6 +133325,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/eu-north-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -133142,6 +133612,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/eu-north-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -133356,6 +133828,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-south-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -133378,6 +133852,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-south-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -133400,6 +133876,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-south-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -133997,6 +134475,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -134019,6 +134499,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -134041,6 +134523,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -134682,6 +135166,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-2/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 3.1e-07,
     "input_cost_per_token_flex": 1.5e-07,
     "input_cost_per_token_priority": 5.4e-07,
@@ -134704,6 +135190,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-2/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.6e-07,
     "input_cost_per_token_flex": 8e-08,
     "input_cost_per_token_priority": 2.8e-07,
@@ -134726,6 +135214,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/eu-west-2/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4e-07,
@@ -134813,6 +135303,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/eu-west-2/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 9.3e-07,
     "input_cost_per_token_flex": 4.65e-07,
     "input_cost_per_token_priority": 1.6275e-06,
@@ -135224,6 +135716,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/eu-west-2/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.55e-06,
     "input_cost_per_token_flex": 7.75e-07,
     "input_cost_per_token_priority": 2.7125e-06,
@@ -135482,6 +135976,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/sa-east-1/mistral.ministral-3-14b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-14b-3-0.md",
     "input_cost_per_token": 2.4e-07,
     "input_cost_per_token_flex": 1.2e-07,
     "input_cost_per_token_priority": 4.2e-07,
@@ -135504,6 +136000,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/sa-east-1/mistral.ministral-3-3b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3b.md",
     "input_cost_per_token": 1.2e-07,
     "input_cost_per_token_flex": 6e-08,
     "input_cost_per_token_priority": 2.1e-07,
@@ -135526,6 +136024,8 @@
     "supports_vision": true
   },
   "bedrock_mantle/sa-east-1/mistral.ministral-3-8b-instruct": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-ministral-3-8b.md",
     "input_cost_per_token": 1.8e-07,
     "input_cost_per_token_flex": 9e-08,
     "input_cost_per_token_priority": 3.2e-07,
@@ -135635,6 +136135,8 @@
     "supports_tool_choice": true
   },
   "bedrock_mantle/sa-east-1/moonshotai.kimi-k2.5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.md",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.26e-06,
@@ -136046,6 +136548,8 @@
     "supports_vision": false
   },
   "bedrock_mantle/sa-east-1/zai.glm-5": {
+    "deprecation_date": "2027-04-25",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5.md",
     "input_cost_per_token": 1.2e-06,
     "input_cost_per_token_flex": 6e-07,
     "input_cost_per_token_priority": 2.1e-06,
@@ -140318,13 +140822,23 @@
   "fal_ai/alibaba/happy-wan/text-to-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
-      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
+      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2026-12-13 (UTC) per the page; the regular rates of $0.05 (480p), $0.10 (720p) and $0.20 (1080p) per second apply from 2026-12-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.2,
-    "output_cost_per_second_1080p": 0.2,
-    "output_cost_per_second_480p": 0.05,
-    "output_cost_per_second_720p": 0.1,
+    "output_cost_per_second": 0.1,
+    "output_cost_per_second_1080p": 0.1,
+    "output_cost_per_second_480p": 0.025,
+    "output_cost_per_second_720p": 0.05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2026-12-14T00:00:00Z",
+        "output_cost_per_second": 0.2,
+        "output_cost_per_second_1080p": 0.2,
+        "output_cost_per_second_480p": 0.05,
+        "output_cost_per_second_720p": 0.1,
+        "source": "https://fal.ai/models/alibaba/happy-wan/text-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -140339,13 +140853,23 @@
   "fal_ai/alibaba/happy-wan/image-to-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
-      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
+      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2026-12-13 (UTC) per the page; the regular rates of $0.05 (480p), $0.10 (720p) and $0.20 (1080p) per second apply from 2026-12-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.2,
-    "output_cost_per_second_1080p": 0.2,
-    "output_cost_per_second_480p": 0.05,
-    "output_cost_per_second_720p": 0.1,
+    "output_cost_per_second": 0.1,
+    "output_cost_per_second_1080p": 0.1,
+    "output_cost_per_second_480p": 0.025,
+    "output_cost_per_second_720p": 0.05,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2026-12-14T00:00:00Z",
+        "output_cost_per_second": 0.2,
+        "output_cost_per_second_1080p": 0.2,
+        "output_cost_per_second_480p": 0.05,
+        "output_cost_per_second_720p": 0.1,
+        "source": "https://fal.ai/models/alibaba/happy-wan/image-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -140433,5 +140957,2776 @@
     "supports_web_search": true,
     "tpm": 500000.0,
     "web_search_billing_unit": "per_query"
+  },
+  "dashscope/deepseek-v4-pro-0813": {
+    "cache_read_input_token_cost": 1.32e-07,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 6.6e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "dashscope/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "dashscope/deepseek-v4.1-flash-1017": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "dashscope/glm-5.3": {
+    "cache_read_input_token_cost": 2.8e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "dashscope/glm-5.2-fast-preview": {
+    "cache_read_input_token_cost": 5.6e-07,
+    "input_cost_per_token": 2.8e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 8.8e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "dashscope/kimi-k3": {
+    "cache_creation_input_token_cost": 3e-06,
+    "cache_creation_input_token_cost_above_1hr": 6e-06,
+    "cache_read_input_token_cost": 3e-07,
+    "explicit_cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.5e-05,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "dashscope/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 4e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "explicit_cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "dashscope/qwen3.7-flash": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.7-flash-2026-07-15": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.6-flash": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.125e-07,
+        "explicit_cache_read_input_token_cost": 2.5e-08,
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-06,
+        "explicit_cache_read_input_token_cost": 1e-07,
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.6-flash-2026-04-16": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.5-flash": {
+    "cache_creation_input_token_cost": 1.25e-07,
+    "explicit_cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "dashscope/qwen3.5-flash-2026-02-23": {
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "dashscope/qwen-plus-2025-12-01": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_reasoning": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.5-plus-2026-04-20": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.5-plus-2026-02-15": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.7-max-2026-06-08": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "dashscope/qwen3.7-max-2026-05-20": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "dashscope/qwen3.7-plus-2026-05-26": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 1.6e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_token": 4.8e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.6-plus": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-06,
+        "explicit_cache_read_input_token_cost": 2e-07,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "dashscope/qwen3.6-plus-2026-04-02": {
+    "litellm_provider": "dashscope",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/deepseek-v4-pro-0813": {
+    "cache_read_input_token_cost": 1.32e-07,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 6.6e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwencloud/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwencloud/deepseek-v4.1-flash-1017": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "qwencloud/glm-5.3": {
+    "cache_read_input_token_cost": 2.8e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwencloud/glm-5.2-fast-preview": {
+    "cache_read_input_token_cost": 5.6e-07,
+    "input_cost_per_token": 2.8e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 8.8e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwencloud/kimi-k3": {
+    "cache_creation_input_token_cost": 3e-06,
+    "cache_creation_input_token_cost_above_1hr": 6e-06,
+    "cache_read_input_token_cost": 3e-07,
+    "explicit_cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.5e-05,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwencloud/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 4e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "explicit_cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwencloud/qwen3.7-flash": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.7-flash-2026-07-15": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.75e-08,
+        "cache_read_input_token_cost": 6e-09,
+        "explicit_cache_read_input_token_cost": 3e-09,
+        "input_cost_per_token": 3e-08,
+        "output_cost_per_token": 1.3e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_read_input_token_cost": 2e-08,
+        "explicit_cache_read_input_token_cost": 1e-08,
+        "input_cost_per_token": 1e-07,
+        "output_cost_per_token": 4e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_read_input_token_cost": 4e-08,
+        "explicit_cache_read_input_token_cost": 2e-08,
+        "input_cost_per_token": 2e-07,
+        "output_cost_per_token": 8e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.6-flash": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.125e-07,
+        "explicit_cache_read_input_token_cost": 2.5e-08,
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.25e-06,
+        "explicit_cache_read_input_token_cost": 1e-07,
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.6-flash-2026-04-16": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 2.5e-07,
+        "output_cost_per_token": 1.5e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1e-06,
+        "output_cost_per_token": 4e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.5-flash": {
+    "cache_creation_input_token_cost": 1.25e-07,
+    "explicit_cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwencloud/qwen3.5-flash-2026-02-23": {
+    "input_cost_per_token": 1e-07,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwencloud/qwen-plus-2025-12-01": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_reasoning": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_reasoning_token": 4e-06,
+        "output_cost_per_token": 1.2e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_reasoning_token": 1.2e-05,
+        "output_cost_per_token": 3.6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.5-plus-2026-04-20": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.5-plus-2026-02-15": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 2.4e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.7-max-2026-06-08": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwencloud/qwen3.7-max-2026-05-20": {
+    "cache_creation_input_token_cost": 3.125e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "explicit_cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwencloud/qwen3.7-plus-2026-05-26": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_read_input_token_cost": 8e-08,
+        "explicit_cache_read_input_token_cost": 4e-08,
+        "input_cost_per_token": 4e-07,
+        "output_cost_per_token": 1.6e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.5e-06,
+        "cache_read_input_token_cost": 2.4e-07,
+        "explicit_cache_read_input_token_cost": 1.2e-07,
+        "input_cost_per_token": 1.2e-06,
+        "output_cost_per_token": 4.8e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.6-plus": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.25e-07,
+        "explicit_cache_read_input_token_cost": 5e-08,
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5e-06,
+        "explicit_cache_read_input_token_cost": 2e-07,
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwencloud/qwen3.6-plus-2026-04-02": {
+    "litellm_provider": "qwencloud",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 5e-07,
+        "output_cost_per_token": 3e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 2e-06,
+        "output_cost_per_token": 6e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/deepseek-v4-pro-0813": {
+    "cache_read_input_token_cost": 1.272e-07,
+    "input_cost_per_token": 1.272e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 6.36e-08,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 6.36e-07,
+      "output_cost_per_token": 1.908e-06
+    },
+    "output_cost_per_token": 3.816e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwen_ai_platform/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 5.66e-09,
+    "input_cost_per_token": 2.83e-07,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.82e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.41e-07,
+      "output_cost_per_token": 5.65e-07
+    },
+    "output_cost_per_token": 1.131e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/deepseek-v4.1-flash-1017": {
+    "cache_read_input_token_cost": 5.66e-09,
+    "input_cost_per_token": 2.83e-07,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.82e-09,
+      "hours_utc": "14:00-00:00",
+      "input_cost_per_token": 1.41e-07,
+      "output_cost_per_token": 5.65e-07
+    },
+    "output_cost_per_token": 1.131e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/glm-5.3": {
+    "cache_read_input_token_cost": 2.8275e-07,
+    "input_cost_per_token": 1.131e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 3.957e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwen_ai_platform/glm-5.2-fast-preview": {
+    "cache_read_input_token_cost": 5.5e-07,
+    "input_cost_per_token": 2.2e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 7.702e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwen_ai_platform/kimi-k3": {
+    "cache_creation_input_token_cost": 2.827e-06,
+    "cache_creation_input_token_cost_above_1hr": 5.654e-06,
+    "cache_read_input_token_cost": 2.827e-07,
+    "explicit_cache_read_input_token_cost": 2.827e-07,
+    "input_cost_per_token": 2.827e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.4133e-05,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 1.837e-06,
+    "cache_creation_input_token_cost_above_1hr": 3.674e-06,
+    "cache_read_input_token_cost": 1.84e-07,
+    "explicit_cache_read_input_token_cost": 1.837e-07,
+    "input_cost_per_token": 1.837e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 9.611e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/kimi-k2.6": {
+    "cache_creation_input_token_cost": 1.11738e-06,
+    "cache_read_input_token_cost": 1.7878e-07,
+    "explicit_cache_read_input_token_cost": 8.939e-08,
+    "input_cost_per_token": 8.939e-07,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 229376,
+    "max_output_tokens": 16384,
+    "mode": "chat",
+    "output_cost_per_token": 3.7131e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/kimi-k2.5": {
+    "cache_creation_input_token_cost": 7.175e-07,
+    "cache_read_input_token_cost": 1.148e-07,
+    "explicit_cache_read_input_token_cost": 5.74e-08,
+    "input_cost_per_token": 5.74e-07,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 229376,
+    "max_output_tokens": 16384,
+    "mode": "chat",
+    "output_cost_per_token": 3.011e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/qwen3.7-flash": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.5e-08,
+        "cache_read_input_token_cost": 5.6e-09,
+        "explicit_cache_read_input_token_cost": 2.8e-09,
+        "input_cost_per_token": 2.8e-08,
+        "output_cost_per_token": 1.1e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.0375e-07,
+        "cache_read_input_token_cost": 1.66e-08,
+        "explicit_cache_read_input_token_cost": 8.3e-09,
+        "input_cost_per_token": 8.3e-08,
+        "output_cost_per_token": 3.3e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.0625e-07,
+        "cache_read_input_token_cost": 3.3e-08,
+        "explicit_cache_read_input_token_cost": 1.65e-08,
+        "input_cost_per_token": 1.65e-07,
+        "output_cost_per_token": 6.6e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.7-flash-2026-07-15": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.5e-08,
+        "cache_read_input_token_cost": 5.6e-09,
+        "explicit_cache_read_input_token_cost": 2.8e-09,
+        "input_cost_per_token": 2.8e-08,
+        "output_cost_per_token": 1.1e-07,
+        "range": [
+          0,
+          32000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.0375e-07,
+        "cache_read_input_token_cost": 1.66e-08,
+        "explicit_cache_read_input_token_cost": 8.3e-09,
+        "input_cost_per_token": 8.3e-08,
+        "output_cost_per_token": 3.3e-07,
+        "range": [
+          32000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.0625e-07,
+        "cache_read_input_token_cost": 3.3e-08,
+        "explicit_cache_read_input_token_cost": 1.65e-08,
+        "input_cost_per_token": 1.65e-07,
+        "output_cost_per_token": 6.6e-07,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.6-flash": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 2.0625e-07,
+        "explicit_cache_read_input_token_cost": 1.65e-08,
+        "input_cost_per_token": 1.65e-07,
+        "output_cost_per_token": 9.9e-07,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 8.25e-07,
+        "explicit_cache_read_input_token_cost": 6.6e-08,
+        "input_cost_per_token": 6.6e-07,
+        "output_cost_per_token": 3.961e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.6-flash-2026-04-16": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 1.65e-07,
+        "output_cost_per_token": 9.9e-07,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 6.6e-07,
+        "output_cost_per_token": 3.961e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.5-flash": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.625e-08,
+        "explicit_cache_read_input_token_cost": 2.9e-09,
+        "input_cost_per_token": 2.9e-08,
+        "output_cost_per_token": 2.87e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.4375e-07,
+        "explicit_cache_read_input_token_cost": 1.15e-08,
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_token": 1.147e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.15e-07,
+        "explicit_cache_read_input_token_cost": 1.72e-08,
+        "input_cost_per_token": 1.72e-07,
+        "output_cost_per_token": 1.72e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.5-flash-2026-02-23": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 2.9e-08,
+        "output_cost_per_token": 2.87e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_token": 1.147e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.72e-07,
+        "output_cost_per_token": 1.72e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen-plus-2025-12-01": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 997952,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_reasoning_token": 1.147e-06,
+        "output_cost_per_token": 2.87e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 3.45e-07,
+        "output_cost_per_reasoning_token": 3.441e-06,
+        "output_cost_per_token": 2.868e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 6.89e-07,
+        "output_cost_per_reasoning_token": 9.175e-06,
+        "output_cost_per_token": 6.881e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.5-plus-2026-04-20": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.4375e-07,
+        "explicit_cache_read_input_token_cost": 1.15e-08,
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_token": 6.88e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 3.5875e-07,
+        "explicit_cache_read_input_token_cost": 2.87e-08,
+        "input_cost_per_token": 2.87e-07,
+        "output_cost_per_token": 1.72e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 7.1625e-07,
+        "explicit_cache_read_input_token_cost": 5.73e-08,
+        "input_cost_per_token": 5.73e-07,
+        "output_cost_per_token": 3.44e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.5-plus-2026-02-15": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 1.15e-07,
+        "output_cost_per_token": 6.88e-07,
+        "range": [
+          0,
+          128000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 2.87e-07,
+        "output_cost_per_token": 1.72e-06,
+        "range": [
+          128000.0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 5.73e-07,
+        "output_cost_per_token": 3.44e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.7-max-2026-06-08": {
+    "cache_creation_input_token_cost": 2.0625e-06,
+    "cache_read_input_token_cost": 3.3e-07,
+    "explicit_cache_read_input_token_cost": 1.65e-07,
+    "input_cost_per_token": 1.65e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.951e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "qwen_ai_platform/qwen3.7-max-2026-05-20": {
+    "cache_creation_input_token_cost": 2.0625e-06,
+    "cache_read_input_token_cost": 3.3e-07,
+    "explicit_cache_read_input_token_cost": 1.65e-07,
+    "input_cost_per_token": 1.65e-06,
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.951e-06,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "qwen_ai_platform/qwen3.7-plus-2026-05-26": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.45e-07,
+        "cache_read_input_token_cost": 5.52e-08,
+        "explicit_cache_read_input_token_cost": 2.76e-08,
+        "input_cost_per_token": 2.76e-07,
+        "output_cost_per_token": 1.101e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.0325e-06,
+        "cache_read_input_token_cost": 1.652e-07,
+        "explicit_cache_read_input_token_cost": 8.26e-08,
+        "input_cost_per_token": 8.26e-07,
+        "output_cost_per_token": 3.301e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.6-plus": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.45e-07,
+        "explicit_cache_read_input_token_cost": 2.76e-08,
+        "input_cost_per_token": 2.76e-07,
+        "output_cost_per_token": 1.651e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 1.37625e-06,
+        "explicit_cache_read_input_token_cost": 1.101e-07,
+        "input_cost_per_token": 1.101e-06,
+        "output_cost_per_token": 6.602e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "qwen_ai_platform/qwen3.6-plus-2026-04-02": {
+    "litellm_provider": "qwen_ai_platform",
+    "max_input_tokens": 991808,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "input_cost_per_token": 2.76e-07,
+        "output_cost_per_token": 1.651e-06,
+        "range": [
+          0,
+          256000.0
+        ]
+      },
+      {
+        "input_cost_per_token": 1.101e-06,
+        "output_cost_per_token": 6.602e-06,
+        "range": [
+          256000.0,
+          1000000.0
+        ]
+      }
+    ]
+  },
+  "hyperbolic/deepseek-v4-flash-0731": {
+    "cache_read_input_token_cost": 1.5e-08,
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1.8e-07,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
+  },
+  "hyperbolic/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
+  },
+  "hyperbolic/glm-5.3": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true
+  },
+  "hyperbolic/glm-5.3-flash": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "hyperbolic/hy4-preview": {
+    "cache_read_input_token_cost": 4.2e-08,
+    "input_cost_per_token": 8.34e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 2.501e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
+  },
+  "hyperbolic/kimi-k3": {
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "mode": "chat",
+    "output_cost_per_token": 1.5e-05,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true,
+    "supports_vision": true
+  },
+  "hyperbolic/mimo-v2.6-flash": {
+    "cache_read_input_token_cost": 2.8e-09,
+    "input_cost_per_token": 1.4e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 2.8e-07,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true,
+    "supports_vision": true
+  },
+  "hyperbolic/minimax-m3": {
+    "cache_read_input_token_cost": 6e-08,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 512000,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true,
+    "supports_vision": true
+  },
+  "hyperbolic/nemotron-3-ultra-550b-a55b": {
+    "cache_read_input_token_cost": 1e-07,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 202800,
+    "max_output_tokens": 182520,
+    "mode": "chat",
+    "output_cost_per_token": 2.2e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
+  },
+  "hyperbolic/step-5-preview": {
+    "cache_read_input_token_cost": 1e-07,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "hyperbolic",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 2.7e-06,
+    "source": "https://hyperbolic.ai/docs/inference/overview.md",
+    "supports_prompt_caching": true,
+    "supports_system_messages": true,
+    "supports_vision": true
+  },
+  "tencent/deepseek-v3.2": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.14e-07,
+    "input_cost_per_token": 5.7e-07,
+    "input_cost_per_token_cache_hit": 1.14e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 96000,
+    "max_output_tokens": 32000,
+    "mode": "chat",
+    "output_cost_per_token": 1.71e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/ap-guangzhou/deepseek-v3.2": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 5.6e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 2.8e-07,
+    "input_cost_per_token_cache_hit": 5.6e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 96000,
+    "max_output_tokens": 32000,
+    "mode": "chat",
+    "output_cost_per_token": 4.2e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/deepseek-v4-pro-202606": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 1.32e-06,
+    "input_cost_per_token_cache_hit": 4.4e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "weekday_timezone": "Asia/Shanghai",
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/deepseek-v4.1-flash-1017": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "input_cost_per_token_cache_hit": 6e-09,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "weekday_timezone": "Asia/Shanghai",
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "tencent/deepseek-v4-flash-202605": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "input_cost_per_token_cache_hit": 6e-09,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "weekday_timezone": "Asia/Shanghai",
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/ap-guangzhou/glm-5.3-flashx": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 7.9e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 2.8e-07,
+    "input_cost_per_token_cache_hit": 7.9e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 9.7e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/glm-5.3-flash": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 3.196e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.1116e-07,
+    "input_cost_per_token_cache_hit": 3.196e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 3.8907e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/glm-5.4": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "input_cost_per_token_cache_hit": 2.6e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/glm-5.4": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 2.779e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.1116e-06,
+    "input_cost_per_token_cache_hit": 2.779e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 3.8907e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/glm-5.3": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 2.779e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.1116e-06,
+    "input_cost_per_token_cache_hit": 2.779e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 3.8907e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/ap-guangzhou/glm-5.2": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 2.8e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.12e-06,
+    "input_cost_per_token_cache_hit": 2.8e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 3.92e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/ap-guangzhou/kimi-k3": {
+    "cache_creation_input_token_cost": 2.731e-06,
+    "cache_creation_input_token_cost_above_1hr": 5.461e-06,
+    "cache_read_input_token_cost": 2.731e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 2.731e-06,
+    "input_cost_per_token_cache_hit": 2.731e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1000000,
+    "mode": "chat",
+    "output_cost_per_token": 1.3653e-05,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 4e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "input_cost_per_token_cache_hit": 2e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1000000,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 1.775e-06,
+    "cache_creation_input_token_cost_above_1hr": 3.55e-06,
+    "cache_read_input_token_cost": 1.77e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.775e-06,
+    "input_cost_per_token_cache_hit": 1.77e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1000000,
+    "mode": "chat",
+    "output_cost_per_token": 9.284e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/kimi-k3.1-pro-highspeed": {
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_creation_input_token_cost_above_1hr": 8e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 4e-06,
+    "input_cost_per_token_cache_hit": 2e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1000000,
+    "mode": "chat",
+    "output_cost_per_token": 2e-05,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/kimi-k3.1-pro-highspeed": {
+    "cache_creation_input_token_cost": 3.55e-06,
+    "cache_creation_input_token_cost_above_1hr": 7.099e-06,
+    "cache_read_input_token_cost": 1.77e-07,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 3.55e-06,
+    "input_cost_per_token_cache_hit": 1.77e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 1000000,
+    "mode": "chat",
+    "output_cost_per_token": 1.8567e-05,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "tencent/kimi-k2.6": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.45e-07,
+    "input_cost_per_token": 8.58e-07,
+    "input_cost_per_token_cache_hit": 1.45e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 256000,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 3.566e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/kimi-k2.5": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1e-07,
+    "input_cost_per_token": 6e-07,
+    "input_cost_per_token_cache_hit": 1e-07,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 224000,
+    "max_output_tokens": 16000,
+    "mode": "chat",
+    "output_cost_per_token": 3e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/ap-guangzhou/kimi-k2.5": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 9.8e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 5.6e-07,
+    "input_cost_per_token_cache_hit": 9.8e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 224000,
+    "max_output_tokens": 16000,
+    "mode": "chat",
+    "output_cost_per_token": 2.94e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/hy4-flash": {
+    "cache_read_input_token_cost": 3e-09,
+    "comment": "List rates. https://cloud.tencent.com/document/product/1823/130055 says the 50% Hy4 flash promotion ended on 2026-11-30 at 12:00:00 Beijing time.",
+    "input_cost_per_token": 7e-08,
+    "input_cost_per_token_cache_hit": 3e-09,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 960000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 2.81e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "tencent/hy3": {
+    "cache_read_input_token_cost": 3.3e-08,
+    "input_cost_per_token": 1.32e-07,
+    "input_cost_per_token_cache_hit": 3.3e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 192000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 5.28e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true
+  },
+  "tencent/minimax-m4": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 5e-08,
+    "input_cost_per_token": 8e-07,
+    "input_cost_per_token_cache_hit": 5e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 3.1e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/minimax-m4": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 4.2e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 6.95e-07,
+    "input_cost_per_token_cache_hit": 4.2e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 2.779e-06,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "tencent/minimax-m3.1-flash": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.5e-08,
+    "input_cost_per_token": 1.5e-07,
+    "input_cost_per_token_cache_hit": 1.5e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 512000,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "tencent/ap-guangzhou/minimax-m3.1-flash": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 1.4e-08,
+    "comment": "Guangzhou region prices. Opt in per deployment with model_info.base_model set to this key, e.g. for a tencent/<model> deployment pointed at https://tokenhub.tencentcloudmaas.com/v1.",
+    "input_cost_per_token": 1.39e-07,
+    "input_cost_per_token_cache_hit": 1.4e-08,
+    "litellm_provider": "tencent",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 512000,
+    "mode": "chat",
+    "output_cost_per_token": 5.56e-07,
+    "source": "https://www.tencentcloud.com/document/product/1300/78937",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "perplexity_orchestrator/google/gemini-4-carbon": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 4e-06,
+    "litellm_provider": "perplexity_orchestrator",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 2e-05,
+    "source": "https://docs.perplexity.ai/docs/orchestrator/models",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "supports_prompt_caching": true
+  },
+  "perplexity_orchestrator/amazon/ergo-1.0": {
+    "cache_creation_input_token_cost": 1.25e-06,
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "perplexity_orchestrator",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 3e-06,
+    "source": "https://docs.perplexity.ai/docs/orchestrator/models",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "supports_prompt_caching": true,
+    "supports_reasoning": true
+  },
+  "global.zai.glm-5.4": {
+    "cache_creation_input_token_cost": 1.75e-06,
+    "cache_creation_input_token_cost_batches": 8.75e-07,
+    "cache_creation_input_token_cost_flex": 8.75e-07,
+    "cache_creation_input_token_cost_priority": 3.0625e-06,
+    "cache_read_input_token_cost": 2.6e-07,
+    "cache_read_input_token_cost_batches": 1.3e-07,
+    "cache_read_input_token_cost_flex": 1.3e-07,
+    "cache_read_input_token_cost_priority": 4.55e-07,
+    "input_cost_per_token": 1.4e-06,
+    "input_cost_per_token_batches": 7e-07,
+    "input_cost_per_token_flex": 7e-07,
+    "input_cost_per_token_priority": 2.45e-06,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 872000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "output_cost_per_token_batches": 2.2e-06,
+    "output_cost_per_token_flex": 2.2e-06,
+    "output_cost_per_token_priority": 7.7e-06,
+    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.md",
+    "supports_audio_input": false,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "us.zai.glm-5.4": {
+    "cache_creation_input_token_cost": 1.925e-06,
+    "cache_creation_input_token_cost_batches": 9.625e-07,
+    "cache_creation_input_token_cost_flex": 9.625e-07,
+    "cache_creation_input_token_cost_priority": 3.36875e-06,
+    "cache_read_input_token_cost": 2.86e-07,
+    "cache_read_input_token_cost_batches": 1.43e-07,
+    "cache_read_input_token_cost_flex": 1.43e-07,
+    "cache_read_input_token_cost_priority": 5.005e-07,
+    "input_cost_per_token": 1.54e-06,
+    "input_cost_per_token_batches": 7.7e-07,
+    "input_cost_per_token_flex": 7.7e-07,
+    "input_cost_per_token_priority": 2.695e-06,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 872000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.84e-06,
+    "output_cost_per_token_batches": 2.42e-06,
+    "output_cost_per_token_flex": 2.42e-06,
+    "output_cost_per_token_priority": 8.47e-06,
+    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.md",
+    "supports_audio_input": false,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "runwayml/happywan": {
+    "litellm_provider": "runwayml",
+    "metadata": {
+      "comment": "Output: 5/10/20 credits per second at 480p/720p/1080p @ $0.01 per credit; input video billed additionally at 5/10/20 credits per input second is not modeled"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.1,
+    "output_cost_per_second_1080p": 0.2,
+    "output_cost_per_second_480p": 0.05,
+    "source": "https://docs.dev.runwayml.com/guides/pricing/",
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
+  "runwayml/happywan_prime": {
+    "litellm_provider": "runwayml",
+    "metadata": {
+      "comment": "Output: 6.8/14/28 credits per second at 480p/720p/1080p @ $0.01 per credit; input video billed additionally at 4.08/8.4/16.8 credits per input second is not modeled"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.14,
+    "output_cost_per_second_1080p": 0.28,
+    "output_cost_per_second_480p": 0.068,
+    "source": "https://docs.dev.runwayml.com/guides/pricing/",
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
+  "vertex_ai/gemini-robotics-er-2-streaming-preview": {
+    "input_cost_per_audio_token": 1e-06,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "vertex_ai",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 32768,
+    "mode": "realtime",
+    "output_cost_per_reasoning_token": 5e-06,
+    "output_cost_per_token": 5e-06,
+    "search_context_cost_per_query": {
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014,
+      "search_context_size_high": 0.014
+    },
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_endpoints": [
+      "/vertex_ai/live",
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": false,
+    "supports_computer_use": false,
+    "supports_function_calling": true,
+    "supports_prompt_caching": false,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_url_context": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "web_search_billing_unit": "per_query"
+  },
+  "gemini-nano-banana-3": {
+    "cache_read_input_token_cost": 1.5e-07,
+    "cache_read_input_token_cost_batches": 7.5e-08,
+    "cache_read_input_token_cost_priority": 2.7e-07,
+    "input_cost_per_image": 0.00168,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_token_batches": 7.5e-07,
+    "input_cost_per_token_priority": 2.7e-06,
+    "litellm_provider": "vertex_ai-language-models",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "image_generation",
+    "output_cost_per_image": 0.0336,
+    "output_cost_per_image_token": 3e-05,
+    "output_cost_per_image_token_batches": 1.5e-05,
+    "output_cost_per_image_token_priority": 5.4e-05,
+    "output_cost_per_token": 7.5e-06,
+    "output_cost_per_token_batches": 3.75e-06,
+    "output_cost_per_token_priority": 1.35e-05,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "medium",
+      "high"
+    ],
+    "search_context_cost_per_query": {
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014,
+      "search_context_size_high": 0.014
+    },
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/images/generations",
+      "/v1/images/edits",
+      "/v1/batch"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_minimal_reasoning_effort": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_system_messages": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "web_search_billing_unit": "per_query"
+  },
+  "vertex_ai/gemini-nano-banana-3": {
+    "cache_read_input_token_cost": 1.5e-07,
+    "cache_read_input_token_cost_batches": 7.5e-08,
+    "cache_read_input_token_cost_priority": 2.7e-07,
+    "input_cost_per_image": 0.00168,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_token_batches": 7.5e-07,
+    "input_cost_per_token_priority": 2.7e-06,
+    "litellm_provider": "vertex_ai-language-models",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "image_generation",
+    "output_cost_per_image": 0.0336,
+    "output_cost_per_image_token": 3e-05,
+    "output_cost_per_image_token_batches": 1.5e-05,
+    "output_cost_per_image_token_priority": 5.4e-05,
+    "output_cost_per_token": 7.5e-06,
+    "output_cost_per_token_batches": 3.75e-06,
+    "output_cost_per_token_priority": 1.35e-05,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "medium",
+      "high"
+    ],
+    "search_context_cost_per_query": {
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014,
+      "search_context_size_high": 0.014
+    },
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/images/generations",
+      "/v1/images/edits",
+      "/v1/batch"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_logprobs": false,
+    "supports_minimal_reasoning_effort": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_system_messages": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "web_search_billing_unit": "per_query"
+  },
+  "meta/muse-ember-1.1": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "meta",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288,
+    "metadata": {
+      "notes": "Muse Ember 1.1 is free on Meta Model API from December 8 until 11:59pm Pacific Time on December 15, 2026, so the token costs are 0 until then. From December 16, 2026 the regular rates apply: input $0.07, cached input $0.002, and output $0.35 per 1M tokens, at any context length."
+    },
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 2e-09,
+        "effective_at": "2026-12-16T08:00:00Z",
+        "input_cost_per_token": 7e-08,
+        "output_cost_per_token": 3.5e-07,
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      }
+    ],
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.0025,
+      "search_context_size_low": 0.0025,
+      "search_context_size_medium": 0.0025
+    },
+    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true
   }
 }
