@@ -12610,7 +12610,9 @@
       "model": "anthropic.claude-sonnet-4-5-20250929-v1:0",
       "litellm_provider": "bedrock"
     },
-    "supports_tool_schema_defs": true
+    "supports_tool_schema_defs": true,
+    "input_cost_per_token_batches": 1.8e-06,
+    "output_cost_per_token_batches": 9e-06
   },
   "bedrock/us-gov-east-1/claude-sonnet-4-5-20250929-v1:0": {
     "cache_creation_input_token_cost": 4.5e-06,
@@ -12836,7 +12838,9 @@
       "model": "anthropic.claude-sonnet-4-5-20250929-v1:0",
       "litellm_provider": "bedrock"
     },
-    "supports_tool_schema_defs": true
+    "supports_tool_schema_defs": true,
+    "input_cost_per_token_batches": 1.8e-06,
+    "output_cost_per_token_batches": 9e-06
   },
   "bedrock/us-gov-west-1/claude-sonnet-4-5-20250929-v1:0": {
     "cache_creation_input_token_cost": 4.5e-06,
@@ -15473,7 +15477,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-flash-2025-07-28": {
     "litellm_provider": "dashscope",
@@ -15501,7 +15507,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-image-2.0": {
     "litellm_provider": "dashscope",
@@ -15552,7 +15560,9 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": false,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen-mt-flash": {
     "input_cost_per_token": 1.6e-07,
@@ -15629,7 +15639,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-01-25": {
     "input_cost_per_token": 4e-07,
@@ -15641,7 +15653,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-04-28": {
     "input_cost_per_token": 4e-07,
@@ -15654,7 +15668,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-07-14": {
     "input_cost_per_token": 4e-07,
@@ -15667,7 +15683,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-07-28": {
     "litellm_provider": "dashscope",
@@ -15697,7 +15715,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-09-11": {
     "litellm_provider": "dashscope",
@@ -15727,7 +15747,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen-plus-2025-12-01": {
     "litellm_provider": "openai",
@@ -15804,7 +15826,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-turbo": {
     "input_cost_per_token": 5e-08,
@@ -15817,7 +15841,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-turbo-2024-11-01": {
     "input_cost_per_token": 5e-08,
@@ -15829,7 +15855,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-05-13",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-turbo-2025-04-28": {
     "input_cost_per_token": 5e-08,
@@ -15842,7 +15870,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-05-13",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-turbo-latest": {
     "input_cost_per_token": 5e-08,
@@ -15855,7 +15885,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-05-13",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen-vl-ocr": {
     "input_cost_per_token": 7e-08,
@@ -15889,7 +15921,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-asr-flash": {
     "input_cost_per_second": 3.5e-05,
@@ -15994,7 +16028,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-coder-flash-2025-07-28": {
     "litellm_provider": "dashscope",
@@ -16038,7 +16074,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-coder-plus": {
     "litellm_provider": "dashscope",
@@ -16086,7 +16124,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-coder-plus-2025-07-22": {
     "litellm_provider": "dashscope",
@@ -16130,7 +16170,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen3-livetranslate-flash": {
     "input_cost_per_audio_token": 1.577e-06,
@@ -16206,7 +16248,9 @@
           252000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-max-2026-01-23": {
     "litellm_provider": "dashscope",
@@ -16242,7 +16286,9 @@
           252000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-max-preview": {
     "litellm_provider": "dashscope",
@@ -16278,7 +16324,9 @@
           252000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-next-80b-a3b-instruct": {
     "input_cost_per_token": 1.5e-07,
@@ -16289,7 +16337,9 @@
     "output_cost_per_token": 1.2e-06,
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-next-80b-a3b-thinking": {
     "input_cost_per_token": 1.5e-07,
@@ -16301,7 +16351,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-tts-flash-realtime": {
     "input_cost_per_character": 1.3e-05,
@@ -16328,7 +16380,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-vl-235b-a22b-thinking": {
     "input_cost_per_token": 4e-07,
@@ -16341,7 +16395,9 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-vl-32b-instruct": {
     "input_cost_per_token": 1.6e-07,
@@ -16353,7 +16409,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supports_function_calling": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-vl-32b-thinking": {
     "input_cost_per_token": 1.6e-07,
@@ -16366,7 +16424,9 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3-vl-plus": {
     "litellm_provider": "dashscope",
@@ -16413,7 +16473,9 @@
           256000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen3.5-122b-a10b": {
     "input_cost_per_token": 4.0000000000000003e-07,
@@ -16753,7 +16815,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-01-19",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwen3.5-plus-2026-02-15": {
     "litellm_provider": "openai",
@@ -17146,7 +17210,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supports_function_calling": true,
     "supports_reasoning": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "databricks/databricks-bge-large-en": {
     "cache_creation_input_token_cost": 1.0003e-07,
@@ -43967,6 +44033,8 @@
     ]
   },
   "stability.sd3-5-large-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_generation",
@@ -43979,30 +44047,40 @@
     "output_cost_per_image": 0.08
   },
   "stability.stable-conservative-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.4
   },
   "stability.stable-creative-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.6
   },
   "stability.stable-fast-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.03
   },
   "stability.stable-image-control-sketch-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-control-structure-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -44015,42 +44093,56 @@
     "output_cost_per_image": 0.04
   },
   "stability.stable-image-core-v1:1": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_generation",
     "output_cost_per_image": 0.04
   },
   "stability.stable-image-erase-object-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-inpaint-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-remove-background-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-search-recolor-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-search-replace-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.07
   },
   "stability.stable-image-style-guide-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -44063,18 +44155,24 @@
     "output_cost_per_image": 0.14
   },
   "stability.stable-image-ultra-v1:1": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_generation",
     "output_cost_per_image": 0.14
   },
   "stability.stable-outpaint-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
     "output_cost_per_image": 0.06
   },
   "stability.stable-style-transfer-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -45257,7 +45355,9 @@
       "model": "anthropic.claude-sonnet-4-5-20250929-v1:0",
       "litellm_provider": "bedrock"
     },
-    "supports_tool_schema_defs": true
+    "supports_tool_schema_defs": true,
+    "input_cost_per_token_batches": 1.8e-06,
+    "output_cost_per_token_batches": 9e-06
   },
   "us.amazon.nova-2-lite-v1:0": {
     "cache_creation_input_token_cost": 0.0,
@@ -55804,7 +55904,9 @@
     },
     "metadata": {
       "comment": "HappyHorse 1.0 text-to-video. No 480P tier. China (Beijing) list price per output second, USD, matching this prefix's default host. The base rate is the 1080P default tier."
-    }
+    },
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "glm-5.2-fast-preview": {
     "cache_read_input_token_cost": 5.6e-07,
@@ -55862,7 +55964,9 @@
     },
     "metadata": {
       "comment": "HappyHorse 1.0 image-to-video from a first frame. No 480P tier. China (Beijing) list price per output second, USD, matching this prefix's default host. The base rate is the 1080P default tier."
-    }
+    },
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/happyhorse-1.0-r2v": {
     "litellm_provider": "dashscope",
@@ -55886,7 +55990,9 @@
     },
     "metadata": {
       "comment": "HappyHorse 1.0 reference-to-video. No 480P tier. China (Beijing) list price per output second, USD, matching this prefix's default host. The base rate is the 1080P default tier."
-    }
+    },
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/wan2.7-t2v": {
     "litellm_provider": "dashscope",
@@ -55910,7 +56016,9 @@
     },
     "metadata": {
       "comment": "Wan 2.7 text-to-video. No 480P tier. China (Beijing) list price per output second, USD, matching this prefix's default host. The base rate is the 1080P default tier."
-    }
+    },
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "text-embedding-v3": {
     "input_cost_per_token": 7e-08,
@@ -56193,7 +56301,9 @@
     },
     "metadata": {
       "comment": "Wan 2.7 reference-to-video. No 480P tier. China (Beijing) list price per output second, USD, matching this prefix's default host. The base rate is the 1080P default tier."
-    }
+    },
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "qwencloud/deepseek-v4-flash": {
     "cache_read_input_token_cost": 4e-08,
@@ -65082,6 +65192,8 @@
     "supports_vision": false
   },
   "us.stability.stable-conservative-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65089,6 +65201,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-creative-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65096,6 +65210,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-fast-upscale-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65103,6 +65219,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-outpaint-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65110,6 +65228,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-control-sketch-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65117,6 +65237,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-control-structure-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65124,6 +65246,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-erase-object-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65131,6 +65255,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-inpaint-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65138,6 +65264,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-remove-background-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65145,6 +65273,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-search-recolor-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65152,6 +65282,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-search-replace-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65159,6 +65291,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-image-style-guide-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -65166,6 +65300,8 @@
     "source": "https://aws.amazon.com/bedrock/pricing/"
   },
   "us.stability.stable-style-transfer-v1:0": {
+    "deprecation_date": "2027-05-09",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "litellm_provider": "bedrock",
     "max_input_tokens": 77,
     "mode": "image_edit",
@@ -68108,8 +68244,6 @@
   "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us": {
     "cache_read_input_token_cost": 4.5e-08,
     "cache_read_input_token_cost_priority": 5.625e-08,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/changelog.md",
     "input_cost_per_token": 2.25e-07,
     "input_cost_per_token_priority": 2.8125e-07,
     "litellm_provider": "fireworks_ai",
@@ -68119,7 +68253,6 @@
     "output_cost_per_token": 7.5e-07,
     "output_cost_per_token_priority": 9.375e-07,
     "source": "https://docs.fireworks.ai/changelog.md",
-    "successor_model": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
     "supports_response_schema": true,
@@ -68148,8 +68281,6 @@
   "fireworks_ai/glm-5p3-flash-us": {
     "cache_read_input_token_cost": 4.5e-08,
     "cache_read_input_token_cost_priority": 5.625e-08,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/changelog.md",
     "input_cost_per_token": 2.25e-07,
     "input_cost_per_token_priority": 2.8125e-07,
     "litellm_provider": "fireworks_ai",
@@ -68159,7 +68290,6 @@
     "output_cost_per_token": 7.5e-07,
     "output_cost_per_token_priority": 9.375e-07,
     "source": "https://docs.fireworks.ai/changelog.md",
-    "successor_model": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
     "supports_response_schema": true,
@@ -81654,7 +81784,9 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "deprecation_date": "2026-10-10",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/deepseek-v4-flash-0731": {
     "cache_read_input_token_cost": 4.4e-08,
@@ -82129,7 +82261,9 @@
     "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-audio-3.1-asr-flash": {
     "input_cost_per_token": 1.5e-07,
@@ -90642,8 +90776,6 @@
   "fireworks_ai/nemotron-lightning-3p5-30b-a3b": {
     "cache_read_input_token_cost": 1e-08,
     "cache_read_input_token_cost_priority": 1.25e-08,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/api-reference/list-models.md",
     "input_cost_per_token": 5e-08,
     "input_cost_per_token_priority": 6.25e-08,
     "litellm_provider": "fireworks_ai",
@@ -90653,7 +90785,6 @@
     "output_cost_per_token": 2e-07,
     "output_cost_per_token_priority": 2.5e-07,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
-    "successor_model": "Nemotron Super VL",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
@@ -90663,8 +90794,6 @@
   "fireworks_ai/nemotron-3-ultra-nvfp4": {
     "cache_read_input_token_cost": 1.2e-07,
     "cache_read_input_token_cost_priority": 1.5e-07,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/api-reference/list-models.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_priority": 7.5e-07,
     "litellm_provider": "fireworks_ai",
@@ -90674,7 +90803,6 @@
     "output_cost_per_token": 2.4e-06,
     "output_cost_per_token_priority": 3e-06,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
-    "successor_model": "Nemotron Super VL",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
     "supports_reasoning": true,
@@ -90706,8 +90834,6 @@
   "fireworks_ai/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {
     "cache_read_input_token_cost": 1e-08,
     "cache_read_input_token_cost_priority": 1.25e-08,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/api-reference/list-models.md",
     "input_cost_per_token": 5e-08,
     "input_cost_per_token_priority": 6.25e-08,
     "litellm_provider": "fireworks_ai",
@@ -90717,7 +90843,6 @@
     "output_cost_per_token": 2e-07,
     "output_cost_per_token_priority": 2.5e-07,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
-    "successor_model": "Nemotron Super VL",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
@@ -90727,8 +90852,6 @@
   "fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4": {
     "cache_read_input_token_cost": 1.2e-07,
     "cache_read_input_token_cost_priority": 1.5e-07,
-    "deprecation_date": "2026-11-07",
-    "deprecation_source": "https://docs.fireworks.ai/api-reference/list-models.md",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_priority": 7.5e-07,
     "litellm_provider": "fireworks_ai",
@@ -90738,7 +90861,6 @@
     "output_cost_per_token": 2.4e-06,
     "output_cost_per_token_priority": 3e-06,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
-    "successor_model": "Nemotron Super VL",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
     "supports_reasoning": true,
@@ -96920,7 +97042,8 @@
         "input_cost_per_token": 1.0000000000000001e-07,
         "output_cost_per_token": 5e-07,
         "cache_read_input_token_cost": 1e-08,
-        "cache_creation_input_token_cost": 1.25e-07
+        "cache_creation_input_token_cost": 1.25e-07,
+        "cache_creation_input_token_cost_above_12hr": 2.5e-07
       },
       {
         "range": [
@@ -96930,10 +97053,12 @@
         "input_cost_per_token": 2.0000000000000002e-07,
         "output_cost_per_token": 7.5e-07,
         "cache_read_input_token_cost": 2e-08,
-        "cache_creation_input_token_cost": 2.5e-07
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_creation_input_token_cost_above_12hr": 5e-07
       }
     ],
-    "source": "https://opencode.ai/v2/docs/console/go/"
+    "source": "https://opencode.ai/v2/docs/console/go/",
+    "cache_creation_input_token_cost_above_12hr": 2.5e-07
   },
   "opencode_go/gpt-5.6-luna": {
     "litellm_provider": "opencode_go",
@@ -96959,7 +97084,8 @@
         "input_cost_per_token": 2.0000000000000002e-07,
         "output_cost_per_token": 1.2e-06,
         "cache_read_input_token_cost": 2e-08,
-        "cache_creation_input_token_cost": 2.5e-07
+        "cache_creation_input_token_cost": 2.5e-07,
+        "cache_creation_input_token_cost_above_12hr": 5e-07
       },
       {
         "range": [
@@ -96969,10 +97095,12 @@
         "input_cost_per_token": 4.0000000000000003e-07,
         "output_cost_per_token": 1.8000000000000001e-06,
         "cache_read_input_token_cost": 4e-08,
-        "cache_creation_input_token_cost": 5e-07
+        "cache_creation_input_token_cost": 5e-07,
+        "cache_creation_input_token_cost_above_12hr": 1e-06
       }
     ],
-    "source": "https://opencode.ai/v2/docs/console/go/"
+    "source": "https://opencode.ai/v2/docs/console/go/",
+    "cache_creation_input_token_cost_above_12hr": 5e-07
   },
   "opencode_go/claude-haiku-5-5": {
     "litellm_provider": "opencode_go",
@@ -97086,9 +97214,9 @@
     ],
     "input_cost_per_token": 2e-06,
     "output_cost_per_token": 1e-05,
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "cache_read_input_token_cost": 2e-07,
     "cache_creation_input_token_cost": 2e-06,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 1048576,
     "max_input_tokens": 1048576,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -97105,7 +97233,7 @@
     "output_cost_per_token": 1.5e-05,
     "cache_read_input_token_cost": 3e-07,
     "cache_creation_input_token_cost": 3e-06,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 1048576,
     "max_input_tokens": 1048576,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -97158,7 +97286,35 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_vision": true,
-    "source": "https://opencode.ai/v2/docs/console/go/"
+    "source": "https://opencode.ai/v2/docs/console/go/",
+    "off_peak_pricing": {
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "cache_read_input_token_cost": 3e-09,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    }
   },
   "opencode_go/deepseek-v4-pro": {
     "litellm_provider": "opencode_go",
@@ -97174,7 +97330,35 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_vision": false,
-    "source": "https://opencode.ai/v2/docs/console/go/"
+    "source": "https://opencode.ai/v2/docs/console/go/",
+    "off_peak_pricing": {
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "cache_read_input_token_cost": 2.2e-08,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    }
   },
   "opencode_go/mimo-v2.6-flash": {
     "litellm_provider": "opencode_go",
@@ -97249,7 +97433,7 @@
     "input_cost_per_token": 1.5e-07,
     "output_cost_per_token": 6e-07,
     "cache_read_input_token_cost": 1.5e-08,
-    "max_output_tokens": 512000,
+    "max_output_tokens": 524288,
     "max_input_tokens": 1000000,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -97270,7 +97454,27 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_vision": true,
-    "source": "https://opencode.ai/v2/docs/console/go/"
+    "source": "https://opencode.ai/v2/docs/console/go/",
+    "tiered_pricing": [
+      {
+        "range": [
+          0,
+          512000
+        ],
+        "input_cost_per_token": 3e-07,
+        "output_cost_per_token": 1.2e-06,
+        "cache_read_input_token_cost": 6e-08
+      },
+      {
+        "range": [
+          512000,
+          1000000
+        ],
+        "input_cost_per_token": 6e-07,
+        "output_cost_per_token": 2.4e-06,
+        "cache_read_input_token_cost": 1.2e-07
+      }
+    ]
   },
   "opencode_go/muse-spark-1.3-contributor": {
     "litellm_provider": "opencode_go",
@@ -116337,12 +116541,12 @@
   "replicate/prunaai/p-video-2-pro-replace": {
     "litellm_provider": "replicate",
     "mode": "video_generation",
-    "output_cost_per_second": 0.05,
-    "output_cost_per_second_1080p": 0.06,
-    "output_cost_per_second_2k": 0.07,
-    "output_cost_per_second_480p": 0.025,
-    "output_cost_per_second_4k": 0.09,
-    "output_cost_per_second_768p": 0.05,
+    "output_cost_per_second": 0.1,
+    "output_cost_per_second_1080p": 0.12,
+    "output_cost_per_second_2k": 0.14,
+    "output_cost_per_second_480p": 0.05,
+    "output_cost_per_second_4k": 0.18,
+    "output_cost_per_second_768p": 0.1,
     "source": "https://replicate.com/prunaai/p-video-2-pro-replace"
   },
   "replicate/prunaai/p-video-animate": {
@@ -141301,7 +141505,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3.5-flash-2026-02-23": {
     "input_cost_per_token": 1e-07,
@@ -141315,7 +141521,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen-plus-2025-12-01": {
     "litellm_provider": "dashscope",
@@ -141343,7 +141551,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-03-01",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3.5-plus-2026-04-20": {
     "litellm_provider": "dashscope",
@@ -141378,7 +141588,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-01-19",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3.5-plus-2026-02-15": {
     "litellm_provider": "dashscope",
@@ -141408,7 +141620,9 @@
           1000000.0
         ]
       }
-    ]
+    ],
+    "deprecation_date": "2027-01-19",
+    "deprecation_source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
   },
   "dashscope/qwen3.7-max-2026-06-08": {
     "cache_creation_input_token_cost": 3.125e-06,
@@ -144846,5 +145060,197 @@
     "supports_response_schema": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true
+  },
+  "mistral/glm-5-latest-short": {
+    "alias_of": "mistral/zai-glm-5-3"
+  },
+  "zai/glm-5.4": {
+    "cache_creation_input_token_cost": 0,
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "zai",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://docs.z.ai/guides/overview/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "sarvam/qwen38-27b": {
+    "cache_read_input_token_cost": 5.319148936e-08,
+    "input_cost_per_token": 1.914893617e-07,
+    "litellm_provider": "sarvam",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 2.446808511e-06,
+    "source": "https://www.sarvam.ai/token-factory/pricing",
+    "supports_audio_input": false,
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_video_input": false,
+    "supports_vision": true
+  },
+  "opencode_go/glm-5.4": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 1.4e-06,
+    "output_cost_per_token": 4.4e-06,
+    "cache_read_input_token_cost": 2.6e-07,
+    "max_output_tokens": 131072,
+    "max_input_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
+  },
+  "opencode_go/hy4": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 8.34e-07,
+    "output_cost_per_token": 2.501e-06,
+    "cache_read_input_token_cost": 4.2e-08,
+    "max_output_tokens": 65536,
+    "max_input_tokens": 983040,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
+  },
+  "opencode_go/hy4-flash": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 7e-08,
+    "output_cost_per_token": 2.81e-07,
+    "cache_read_input_token_cost": 3e-09,
+    "max_output_tokens": 65536,
+    "max_input_tokens": 983040,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
+  },
+  "opencode_go/longcat-2.5": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 3e-07,
+    "output_cost_per_token": 1.2e-06,
+    "cache_read_input_token_cost": 6e-09,
+    "cache_creation_input_token_cost": 0.0,
+    "max_output_tokens": 262144,
+    "max_input_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
+  },
+  "opencode_go/minimax-m4": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 8e-07,
+    "output_cost_per_token": 3.1e-06,
+    "cache_read_input_token_cost": 5e-08,
+    "max_output_tokens": 262144,
+    "max_input_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
+  },
+  "opencode_go/subq-savant-1.4-free": {
+    "input_cost_per_token": 0,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 4194304,
+    "max_output_tokens": 4194304,
+    "mode": "responses",
+    "output_cost_per_token": 0,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode_go/step-5": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "input_cost_per_token": 1e-06,
+    "output_cost_per_token": 2.7e-06,
+    "cache_read_input_token_cost": 1e-07,
+    "max_output_tokens": 65536,
+    "max_input_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/zen/go/v1/models"
+  },
+  "opencode_go/qwen4-max": {
+    "litellm_provider": "opencode_go",
+    "mode": "chat",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "input_cost_per_token": 1.5e-06,
+    "output_cost_per_token": 4.5e-06,
+    "cache_read_input_token_cost": 7.5e-08,
+    "cache_creation_input_token_cost": 1.875e-06,
+    "cache_creation_input_token_cost_above_1hr": 3e-06,
+    "max_output_tokens": 262144,
+    "max_input_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "source": "https://opencode.ai/v2/docs/console/go/"
   }
 }
