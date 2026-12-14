@@ -1,0 +1,123 @@
+model_prices_and_context_window_test.json
+  1c3752d0b9ae6d29 13756-13777,13802-13811,15600-15622,15810-15839,15978-16006,16293-16340,16647-16686,17032-17064,17357-17369,24474-24489,28373-28389,28454-28463,36211-36238,50944-51031,52542-52551,56057-56092,56183-56211,56440-56455,82595-82624,83000-83014,129606-129653,139231-139352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.0",
+  "base_commit_sha": "b529e6c9ae48b0f876695b426f9505b27f19b768",
+  "prompts": {
+    "1c3752d0b9ae6d29": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6b1b5edbf9c2e51a7fdb20f5",
+        "model": "unknown"
+      },
+      "human_author": "韦成 <weicheng@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 1355,
+      "total_deletions": 420,
+      "accepted_lines": 2432,
+      "overriden_lines": 0
+    },
+    "1ff8e1d30319e839": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6b06a6f5f9c2e51a7fdaa944",
+        "model": "unknown"
+      },
+      "human_author": "韦成 <weicheng@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 3871,
+      "overriden_lines": 0
+    },
+    "4755dc4365afe3b8": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6b160baef9c2e51a7fdb063d",
+        "model": "unknown"
+      },
+      "human_author": "韦成 <weicheng@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 283576,
+      "total_deletions": 278129,
+      "accepted_lines": 4784,
+      "overriden_lines": 0
+    },
+    "ec0c14e1b9d21a23": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6ae9a383f9c2e51a7fda6a5f",
+        "model": "unknown"
+      },
+      "human_author": "韦成 <weicheng@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 10,
+      "overriden_lines": 0
+    },
+    "f0cb07dd10491309": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6b03f0a8f9c2e51a7fda924f",
+        "model": "unknown"
+      },
+      "human_author": "韦成 <weicheng@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 485,
+      "overriden_lines": 0
+    }
+  },
+  "commit_stats": {
+    "git_diff_added_lines": 738,
+    "git_diff_deleted_lines": 1,
+    "ai_additions": 713,
+    "ai_accepted": 713,
+    "BYMC": 6,
+    "mixed_additions": 0,
+    "BYAC": 713,
+    "BYRC": 0,
+    "per_file": {
+      "model_prices_and_context_window_test.json": {
+        "BYMC": [
+          "16341-16342",
+          "16687-16688",
+          "139353",
+          "146011"
+        ],
+        "BYAC": [
+          "13756-13777",
+          "13802-13811",
+          "15600-15622",
+          "15810-15839",
+          "15978-16006",
+          "16293-16340",
+          "16647-16686",
+          "17032-17064",
+          "17357-17369",
+          "24474-24489",
+          "28373-28389",
+          "28454-28463",
+          "36211-36238",
+          "50944-51031",
+          "52542-52551",
+          "56057-56092",
+          "56183-56211",
+          "56440-56455",
+          "82595-82624",
+          "83000-83014",
+          "129606-129653",
+          "139231-139352"
+        ],
+        "BYRC": []
+      }
+    }
+  },
+  "ipa_account": "weicheng",
+  "commit_timestamp": 1797213173,
+  "requirement_id": ""
+}
