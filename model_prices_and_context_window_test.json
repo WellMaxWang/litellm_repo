@@ -10501,7 +10501,9 @@
     "output_cost_per_token": 4e-08,
     "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.ministral-3b-2410-offer?tab=Overview",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-document-ai-2512": {
@@ -10536,7 +10538,9 @@
     "output_cost_per_token": 1.5e-06,
     "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -10549,7 +10553,9 @@
     "output_cost_per_token": 6e-06,
     "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.mistral-ai-large-2407-offer?tab=Overview",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-medium-2505": {
@@ -10564,7 +10570,9 @@
     "output_cost_per_token": 2e-06,
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-nemo": {
@@ -10579,7 +10587,9 @@
     "output_cost_per_token": 1.5e-07,
     "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
     "supports_function_calling": true,
-    "supports_pdf_input": false
+    "supports_max_completion_tokens": false,
+    "supports_pdf_input": false,
+    "supports_stream_options": false
   },
   "azure_ai/mistral-small": {
     "input_cost_per_token": 1e-06,
@@ -10603,7 +10613,9 @@
     "mode": "chat",
     "output_cost_per_token": 3e-07,
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -24936,7 +24948,7 @@
     "supports_image_size": false
   },
   "gemini-2.5-flash-preview-tts": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "successor_model": "gemini/gemini-3.8-flash-tts",
     "input_cost_per_token": 5e-07,
@@ -26812,7 +26824,7 @@
     "supports_image_size": false
   },
   "gemini/gemini-2.5-flash-preview-tts": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "successor_model": "gemini/gemini-3.8-flash-tts",
     "input_cost_per_token": 5e-07,
@@ -26913,7 +26925,7 @@
   },
   "gemini/gemini-2.5-pro-preview-tts": {
     "cache_read_input_token_cost": 1.25e-07,
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "successor_model": "gemini/gemini-3.8-flash-tts",
     "input_cost_per_audio_token": 7e-07,
@@ -38568,8 +38580,8 @@
   "novita/qwen/qwen-mt-plus": {
     "litellm_provider": "novita",
     "mode": "chat",
-    "input_cost_per_token": 2.5e-07,
-    "output_cost_per_token": 7.5e-07,
+    "input_cost_per_token": 2.59e-07,
+    "output_cost_per_token": 7.75e-07,
     "max_input_tokens": 16384,
     "max_output_tokens": 8192,
     "supports_system_messages": true
@@ -55425,8 +55437,10 @@
     "supported_output_modalities": [
       "text"
     ],
+    "supports_max_completion_tokens": false,
     "supports_native_streaming": true,
-    "supports_pdf_input": false
+    "supports_pdf_input": false,
+    "supports_stream_options": false
   },
   "azure_ai/FLUX.2-flex": {
     "deprecation_date": "2027-01-20",
@@ -69390,8 +69404,10 @@
     "supported_output_modalities": [
       "text"
     ],
+    "supports_max_completion_tokens": true,
     "supports_pdf_input": false,
     "supports_response_schema": true,
+    "supports_stream_options": true,
     "supports_vision": true
   },
   "bedrock/us-gov-west-1/nvidia.nemotron-nano-3-30b": {
@@ -70078,26 +70094,10 @@
     "input_cost_per_token_above_272k_tokens": 5.4e-06,
     "cache_creation_input_token_cost": 3.375e-06,
     "cache_creation_input_token_cost_above_272k_tokens": 6.75e-06,
-    "cache_creation_input_token_cost_above_272k_tokens_flex": 3.3e-06,
-    "cache_creation_input_token_cost_above_272k_tokens_priority": 1.32e-05,
-    "cache_creation_input_token_cost_flex": 1.65e-06,
-    "cache_creation_input_token_cost_priority": 6.6e-06,
     "cache_read_input_token_cost": 2.7e-07,
     "cache_read_input_token_cost_above_272k_tokens": 5.4e-07,
-    "cache_read_input_token_cost_above_272k_tokens_flex": 2.64e-07,
-    "cache_read_input_token_cost_above_272k_tokens_priority": 1.056e-06,
-    "cache_read_input_token_cost_flex": 1.32e-07,
-    "cache_read_input_token_cost_priority": 5.28e-07,
-    "input_cost_per_token_above_272k_tokens_flex": 2.64e-06,
-    "input_cost_per_token_above_272k_tokens_priority": 1.056e-05,
-    "input_cost_per_token_flex": 1.32e-06,
-    "input_cost_per_token_priority": 5.28e-06,
     "output_cost_per_token": 1.62e-05,
     "output_cost_per_token_above_272k_tokens": 2.43e-05,
-    "output_cost_per_token_above_272k_tokens_flex": 1.188e-05,
-    "output_cost_per_token_above_272k_tokens_priority": 4.752e-05,
-    "output_cost_per_token_flex": 7.92e-06,
-    "output_cost_per_token_priority": 3.168e-05,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.0144,
       "search_context_size_low": 0.0144,
@@ -70135,26 +70135,10 @@
     "input_cost_per_token_above_272k_tokens": 5.4e-07,
     "cache_creation_input_token_cost": 3.375e-07,
     "cache_creation_input_token_cost_above_272k_tokens": 6.75e-07,
-    "cache_creation_input_token_cost_above_272k_tokens_flex": 3.3e-07,
-    "cache_creation_input_token_cost_above_272k_tokens_priority": 1.32e-06,
-    "cache_creation_input_token_cost_flex": 1.65e-07,
-    "cache_creation_input_token_cost_priority": 6.6e-07,
     "cache_read_input_token_cost": 2.7e-08,
     "cache_read_input_token_cost_above_272k_tokens": 5.4e-08,
-    "cache_read_input_token_cost_above_272k_tokens_flex": 2.64e-08,
-    "cache_read_input_token_cost_above_272k_tokens_priority": 1.056e-07,
-    "cache_read_input_token_cost_flex": 1.32e-08,
-    "cache_read_input_token_cost_priority": 5.28e-08,
-    "input_cost_per_token_above_272k_tokens_flex": 2.64e-07,
-    "input_cost_per_token_above_272k_tokens_priority": 1.056e-06,
-    "input_cost_per_token_flex": 1.32e-07,
-    "input_cost_per_token_priority": 5.28e-07,
     "output_cost_per_token": 1.62e-06,
     "output_cost_per_token_above_272k_tokens": 2.43e-06,
-    "output_cost_per_token_above_272k_tokens_flex": 1.188e-06,
-    "output_cost_per_token_above_272k_tokens_priority": 4.752e-06,
-    "output_cost_per_token_flex": 7.92e-07,
-    "output_cost_per_token_priority": 3.168e-06,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.0144,
       "search_context_size_low": 0.0144,
@@ -89529,7 +89513,7 @@
     "supports_vision": true
   },
   "gemini/gemini-3.1-flash-tts-preview": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "successor_model": "gemini/gemini-3.8-flash-tts",
     "input_cost_per_token": 1e-06,
@@ -119440,9 +119424,11 @@
     "source": "https://docs.mistral.ai/models/mistral-large-4-0",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
+    "supports_max_completion_tokens": true,
     "supports_pdf_input": false,
     "supports_reasoning": true,
     "supports_response_schema": true,
+    "supports_stream_options": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -149635,5 +149621,204 @@
     "supports_audio_input": true,
     "supports_audio_output": true,
     "supports_function_calling": false
+  },
+  "mistral/mistral-5-flash": {
+    "cache_read_input_token_cost": 2.5e-08,
+    "input_cost_per_token": 2.1e-07,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://docs.mistral.ai/models/mistral-5-flash",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "mistral/mistral-5-0-flash": {
+    "cache_read_input_token_cost": 2.5e-08,
+    "input_cost_per_token": 2.1e-07,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://docs.mistral.ai/models/mistral-5-flash",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "mistral/mistral-5-nano": {
+    "cache_read_input_token_cost": 1.25e-08,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 3e-07,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://docs.mistral.ai/models/mistral-5-nano",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "mistral/mistral-5-0-nano": {
+    "cache_read_input_token_cost": 1.25e-08,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 256000,
+    "mode": "chat",
+    "output_cost_per_token": 3e-07,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://docs.mistral.ai/models/mistral-5-nano",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/deepseek/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/deepseek/deepseek-v4.1-flash-1214": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/zai-org/glm-5.4": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/qwen/qwen4-max": {
+    "cache_creation_input_token_cost": 1.767e-06,
+    "cache_creation_input_token_cost_above_1hr": 2.827e-06,
+    "cache_read_input_token_cost": 7.1e-08,
+    "input_cost_per_token": 1.413e-06,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.24e-06,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/moonshotai/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 4e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": {
+    "cache_read_input_token_cost": 9.6e-09,
+    "input_cost_per_token": 4.8e-07,
+    "litellm_provider": "together_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.92e-06,
+    "source": "https://api.together.ai/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fal_ai/pixelcut/expand": {
+    "litellm_provider": "fal_ai",
+    "mode": "image_generation",
+    "output_cost_per_image": 0.02,
+    "source": "https://fal.ai/models/pixelcut/expand",
+    "supported_endpoints": [
+      "/v1/images/edits",
+      "/v1/images/generations"
+    ],
+    "supports_vision": true
   }
 }
