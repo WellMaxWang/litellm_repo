@@ -41003,6 +41003,32 @@
     "supports_reasoning": true,
     "supports_vision": true
   },
+  "MiniMax-M4": {
+    "cache_read_input_token_cost": 5e-08,
+    "default_reasoning_effort": "max",
+    "input_cost_per_token": 8e-07,
+    "litellm_provider": "openai",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 256000,
+    "metadata": {
+      "notes": "思考始终开启，reasoning_effort 可选 low/medium/high/xhigh/max，默认 max；不支持 service_tier。美国托管端点 api-us.minimax.io 价格为输入 $1.20 / 输出 $4.65 / 缓存读取 $0.075 每 1M token，本条目为国际站标准端点价格"
+    },
+    "mode": "chat",
+    "output_cost_per_token": 3.1e-06,
+    "source": "https://platform.minimax.io/docs/pricing/overview",
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true
+  },
   "minimax.minimax-m2": {
     "successor_model": "minimax.minimax-m2.5",
     "deprecation_date": "2027-03-30",
